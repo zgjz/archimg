@@ -1,15 +1,17 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>建筑与环境影像 · archimg.zgjz.org</title>
 <meta name="description" content="建筑与环境影像：1,195 张建筑、城市、景观、遗址、室内与空间影像。每张图片均有独立档案页，标注作者、许可与原始来源。">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://archimg.zgjz.org/">
+<meta name="theme-color" content="#f4f0e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10130f" media="(prefers-color-scheme: dark)">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="zgjz 影像档案">
+<meta property="og:site_name" content="中国建筑 · 影像档案">
 <meta property="og:title" content="建筑与环境影像 · archimg.zgjz.org">
 <meta property="og:description" content="建筑与环境影像：1,195 张建筑、城市、景观、遗址、室内与空间影像。每张图片均有独立档案页，标注作者、许可与原始来源。">
 <meta property="og:url" content="https://archimg.zgjz.org/">
@@ -21,36 +23,27 @@
 <meta name="twitter:title" content="建筑与环境影像 · archimg.zgjz.org">
 <meta name="twitter:description" content="建筑与环境影像：1,195 张建筑、城市、景观、遗址、室内与空间影像。每张图片均有独立档案页，标注作者、许可与原始来源。">
 <meta name="twitter:image" content="https://archimg.zgjz.org/photos/30-st-mary-axe-640.jpg">
-<link rel="stylesheet" href="assets/image-gallery.css">
+<script>try{const t=localStorage.getItem('site-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(_){}</script>
+<link rel="stylesheet" href="./assets/styles.css?v=2026-12-07-p8">
+<link rel="stylesheet" href="./assets/image-gallery.css?v=2026-12-07-p8">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"建筑与环境影像","description":"建筑与环境影像：1,195 张建筑、城市、景观、遗址、室内与空间影像。每张图片均有独立档案页，标注作者、许可与原始来源。","url":"https://archimg.zgjz.org/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"zgjz 中国建筑知识库","url":"https://zgjz.org/"},"about":["建筑","城市","景观","遗址","室内"]}</script>
 </head>
-<body data-shard="archimg">
-<header class="site-head">
-  <div class="head-inner">
-    <a class="brand" href="./index.html" aria-label="建筑与环境影像首页">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span class="brand-text">
-        <span class="brand-label">建筑与环境影像</span>
-        <span class="brand-sub">zgjz image archive / archimg</span>
-      </span>
-    </a>
-    <nav class="top-nav" aria-label="影像档案导航">
-      <a href="https://zgjz.org/">中国建筑</a>
-      <a href="https://archimg.zgjz.org/" aria-current="page">建筑影像</a>
-      <a href="https://pplimg.zgjz.org/">人物影像</a>
-      <a href="https://docimg.zgjz.org/">文献图解</a>
-    </nav>
-  </div>
-</header>
-<main>
-  <section class="hero">
-    <div class="hero-grid">
+<body class="site-archimg" data-shard="archimg">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header"><div class="header-inner"><a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-copy"><strong>建筑与环境影像</strong><small>archimg.zgjz.org</small></span></a><nav class="site-nav" aria-label="站点导航"><a href="https://zgjz.org/" aria-label="中国建筑 / Home"><span class="lang-zh">中国建筑</span><span class="lang-en">Home</span></a><a href="https://atlas.zgjz.org/" aria-label="建筑地图 / Atlas"><span class="lang-zh">建筑地图</span><span class="lang-en">Atlas</span></a><a href="https://people.zgjz.org/" aria-label="建筑人物 / People"><span class="lang-zh">建筑人物</span><span class="lang-en">People</span></a><a href="https://history.zgjz.org/" aria-label="建筑史 / History"><span class="lang-zh">建筑史</span><span class="lang-en">History</span></a><a href="https://learn.zgjz.org/" aria-label="学建筑 / Learning"><span class="lang-zh">学建筑</span><span class="lang-en">Learning</span></a><a href="https://life.zgjz.org/" aria-label="生活营造 / Life"><span class="lang-zh">生活营造</span><span class="lang-en">Life</span></a><a href="./index.html" aria-current="page" aria-label="影像档案 / Images"><span class="lang-zh">影像档案</span><span class="lang-en">Images</span></a></nav><div class="header-actions"><a class="search-link" href="https://zgjz.org/search.html" aria-label="全站搜索" title="全站搜索">⌕</a><button class="language-toggle" type="button" aria-label="EN / 中文 切换语言" title="切换语言"><span id="language-label">EN</span></button><button class="theme-toggle" type="button" aria-label="切换明暗模式" title="切换明暗模式">◐</button></div></div></header>
+<main id="main" class="gallery-main">
+<div class="image-section-bar">
+  <nav class="image-switcher" aria-label="影像分站"><a href="./index.html" aria-current="page">建筑影像 <span>1,195</span></a><a href="https://pplimg.zgjz.org/">人物影像 <span>91</span></a><a href="https://docimg.zgjz.org/">文献图解 <span>58</span></a></nav>
+  <div class="image-utility"><a href="./manifest.json">manifest</a><a href="./rights.csv">rights</a><a href="./sitemap.xml">sitemap</a></div>
+</div>
+<section class="archive-hero">
+    <div class="archive-grid">
       <div>
         <p class="eyebrow">ARCHIMG · BUILT / CITY / LANDSCAPE</p>
         <h1>建筑与环境<br><em>影像</em></h1>
-        <p class="hero-lead">建筑、城市、景观、遗址、室内与空间使用。每一张都可以点开，查看它的图注、作者、许可与原始来源。</p>
+        <p class="archive-lead">建筑、城市、景观、遗址、室内与空间使用。每一张都可以点开，查看它的图注、作者、许可与原始来源。</p>
       </div>
-      <aside class="hero-aside">
+      <aside class="archive-aside">
         <p class="aside-kicker">THE LEDGER / 影像台账</p>
         <p class="aside-copy">从一座塔楼的斜接网格，到一条街道的转角，这里收存建筑环境的多种尺度。</p>
         <div class="stats">
@@ -3328,7 +3321,7 @@
       <a class="tile" href="photo/florence-from-campanile.html" aria-label="打开影像档案：从乔托钟楼俯瞰佛罗伦萨">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/florence-from-campanile-1280.jpg" srcset="https://archimg.zgjz.org/photos/florence-from-campanile-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="1920" alt="从乔托钟楼俯瞰佛罗伦萨，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/florence-from-campanile-1280.jpg" srcset="https://archimg.zgjz.org/photos/florence-from-campanile-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="1920" alt="从乔托钟楼俯瞰佛罗伦萨，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0297 / 1195</span>
       <span class="tile-title">从乔托钟楼俯瞰佛罗伦萨</span>
@@ -3339,7 +3332,7 @@
       <a class="tile" href="photo/foguang-brackets-2011.html" aria-label="打开影像档案：佛光寺东大殿檐下的斗栱">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/foguang-brackets-2011-1280.jpg" srcset="https://archimg.zgjz.org/photos/foguang-brackets-2011-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="1707" alt="佛光寺东大殿檐下的斗栱，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/foguang-brackets-2011-1280.jpg" srcset="https://archimg.zgjz.org/photos/foguang-brackets-2011-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="1707" alt="佛光寺东大殿檐下的斗栱，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0298 / 1195</span>
       <span class="tile-title">佛光寺东大殿檐下的斗栱</span>
@@ -3350,7 +3343,7 @@
       <a class="tile" href="photo/foguang-dougong.html" aria-label="打开影像档案：东大殿前檐斗栱">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/foguang-dougong-1280.jpg" srcset="https://archimg.zgjz.org/photos/foguang-dougong-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="853" alt="东大殿前檐斗栱，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/foguang-dougong-1280.jpg" srcset="https://archimg.zgjz.org/photos/foguang-dougong-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="853" alt="东大殿前檐斗栱，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0299 / 1195</span>
       <span class="tile-title">东大殿前檐斗栱</span>
@@ -3361,7 +3354,7 @@
       <a class="tile" href="photo/foguang-east-hall.html" aria-label="打开影像档案：佛光寺东大殿，重建于 857 年">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/foguang-east-hall-1280.jpg" srcset="https://archimg.zgjz.org/photos/foguang-east-hall-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="995" alt="佛光寺东大殿，重建于 857 年，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/foguang-east-hall-1280.jpg" srcset="https://archimg.zgjz.org/photos/foguang-east-hall-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="995" alt="佛光寺东大殿，重建于 857 年，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0300 / 1195</span>
       <span class="tile-title">佛光寺东大殿，重建于 857 年</span>
@@ -3372,7 +3365,7 @@
       <a class="tile" href="photo/fondation-louis-vuitton-158c68.html" aria-label="打开影像档案：路易威登基金会">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/fondation-louis-vuitton-158c68-1280.jpg" srcset="https://archimg.zgjz.org/photos/fondation-louis-vuitton-158c68-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="960" alt="路易威登基金会，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/fondation-louis-vuitton-158c68-1280.jpg" srcset="https://archimg.zgjz.org/photos/fondation-louis-vuitton-158c68-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="960" alt="路易威登基金会，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0301 / 1195</span>
       <span class="tile-title">路易威登基金会</span>
@@ -6617,7 +6610,7 @@
       <a class="tile" href="photo/nazca-lines.html" aria-label="打开影像档案：纳斯卡线条">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/nazca-lines-1280.jpg" srcset="https://archimg.zgjz.org/photos/nazca-lines-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="851" alt="纳斯卡线条，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/nazca-lines-1280.jpg" srcset="https://archimg.zgjz.org/photos/nazca-lines-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="851" alt="纳斯卡线条，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0596 / 1195</span>
       <span class="tile-title">纳斯卡线条</span>
@@ -6628,7 +6621,7 @@
       <a class="tile" href="photo/neolithic-flint-mines-of-spiennes.html" aria-label="打开影像档案：斯皮耶讷的新石器时代燧石矿">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/neolithic-flint-mines-of-spiennes-1280.jpg" srcset="https://archimg.zgjz.org/photos/neolithic-flint-mines-of-spiennes-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="1920" alt="斯皮耶讷的新石器时代燧石矿，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/neolithic-flint-mines-of-spiennes-1280.jpg" srcset="https://archimg.zgjz.org/photos/neolithic-flint-mines-of-spiennes-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="1920" alt="斯皮耶讷的新石器时代燧石矿，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0597 / 1195</span>
       <span class="tile-title">斯皮耶讷的新石器时代燧石矿</span>
@@ -6639,7 +6632,7 @@
       <a class="tile" href="photo/neuschwanstein-castle.html" aria-label="打开影像档案：新天鹅堡">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/neuschwanstein-castle-1280.jpg" srcset="https://archimg.zgjz.org/photos/neuschwanstein-castle-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="974" alt="新天鹅堡，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/neuschwanstein-castle-1280.jpg" srcset="https://archimg.zgjz.org/photos/neuschwanstein-castle-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="974" alt="新天鹅堡，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0598 / 1195</span>
       <span class="tile-title">新天鹅堡</span>
@@ -6650,7 +6643,7 @@
       <a class="tile" href="photo/new-lanark.html" aria-label="打开影像档案：新拉纳克">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/new-lanark-640.jpg" srcset="https://archimg.zgjz.org/photos/new-lanark-640.jpg 640w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="640" height="480" alt="新拉纳克，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/new-lanark-640.jpg" srcset="https://archimg.zgjz.org/photos/new-lanark-640.jpg 640w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="640" height="480" alt="新拉纳克，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0599 / 1195</span>
       <span class="tile-title">新拉纳克</span>
@@ -6661,7 +6654,7 @@
       <a class="tile" href="photo/ngorongoro-conservation-area.html" aria-label="打开影像档案：恩戈罗恩戈罗自然保护区">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/ngorongoro-conservation-area-1280.jpg" srcset="https://archimg.zgjz.org/photos/ngorongoro-conservation-area-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="960" alt="恩戈罗恩戈罗自然保护区，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/ngorongoro-conservation-area-1280.jpg" srcset="https://archimg.zgjz.org/photos/ngorongoro-conservation-area-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="960" alt="恩戈罗恩戈罗自然保护区，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0600 / 1195</span>
       <span class="tile-title">恩戈罗恩戈罗自然保护区</span>
@@ -9906,7 +9899,7 @@
       <a class="tile" href="photo/qufu-confucius-temple.html" aria-label="打开影像档案：曲阜孔庙">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/qufu-confucius-temple-1280.jpg" srcset="https://archimg.zgjz.org/photos/qufu-confucius-temple-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="851" alt="曲阜孔庙，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/qufu-confucius-temple-1280.jpg" srcset="https://archimg.zgjz.org/photos/qufu-confucius-temple-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="851" alt="曲阜孔庙，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0895 / 1195</span>
       <span class="tile-title">曲阜孔庙</span>
@@ -9917,7 +9910,7 @@
       <a class="tile" href="photo/quirigua.html" aria-label="打开影像档案：基里瓜遗址">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/quirigua-640.jpg" srcset="https://archimg.zgjz.org/photos/quirigua-640.jpg 640w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="640" height="480" alt="基里瓜遗址，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/quirigua-640.jpg" srcset="https://archimg.zgjz.org/photos/quirigua-640.jpg 640w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="640" height="480" alt="基里瓜遗址，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0896 / 1195</span>
       <span class="tile-title">基里瓜遗址</span>
@@ -9928,7 +9921,7 @@
       <a class="tile" href="photo/qutb-minar-complex.html" aria-label="打开影像档案：库特卜塔建筑群">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/qutb-minar-complex-1280.jpg" srcset="https://archimg.zgjz.org/photos/qutb-minar-complex-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="1935" alt="库特卜塔建筑群，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/qutb-minar-complex-1280.jpg" srcset="https://archimg.zgjz.org/photos/qutb-minar-complex-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="1935" alt="库特卜塔建筑群，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0897 / 1195</span>
       <span class="tile-title">库特卜塔建筑群</span>
@@ -9939,7 +9932,7 @@
       <a class="tile" href="photo/qutb-minar-complex-723bbf.html" aria-label="打开影像档案：库特卜塔建筑群 · 影像 2">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/qutb-minar-complex-723bbf-1280.jpg" srcset="https://archimg.zgjz.org/photos/qutb-minar-complex-723bbf-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="1935" alt="库特卜塔建筑群，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/qutb-minar-complex-723bbf-1280.jpg" srcset="https://archimg.zgjz.org/photos/qutb-minar-complex-723bbf-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="1935" alt="库特卜塔建筑群，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0898 / 1195</span>
       <span class="tile-title">库特卜塔建筑群 · 影像 2</span>
@@ -9950,7 +9943,7 @@
       <a class="tile" href="photo/rabat.html" aria-label="打开影像档案：拉巴特">
   <figure>
     
-    <img src="https://archimg.zgjz.org/photos/rabat-1280.jpg" srcset="https://archimg.zgjz.org/photos/rabat-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="720" alt="拉巴特，建筑" loading="lazy" decoding="async">
+    <img src="https://archimg.zgjz.org/photos/rabat-1280.jpg" srcset="https://archimg.zgjz.org/photos/rabat-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 44vw, (max-width: 1320px) 29vw, 22vw" width="1280" height="720" alt="拉巴特，建筑" loading="eager" decoding="async">
     <figcaption>
       <span class="tile-index">No. 0899 / 1195</span>
       <span class="tile-title">拉巴特</span>
@@ -13217,10 +13210,8 @@
     </div>
   </section>
 </main>
-<footer class="site-foot">
-  <p><strong>zgjz 影像档案</strong> · 建筑与环境影像 · archimg.zgjz.org</p>
-  <p>图片与许可见 <a href="./manifest.json">manifest.json</a> / <a href="./rights.csv">rights.csv</a> · <a href="./sitemap.xml">sitemap.xml</a> · <a href="https://zgjz.org/">中国建筑</a></p>
-  <p>图片版权、署名与使用条件以各影像的来源与许可台账为准；建筑作品版权、肖像权与全景自由未逐法域作司法判断。</p>
-</footer>
+<nav class="bottom-nav" aria-label="七个分站"><a href="https://zgjz.org/" aria-label="中国建筑 / Home"><span class="bottom-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5"/><path d="M5.5 10v9h13v-9"/><path d="M9.2 19v-5.4h5.6V19"/></svg></span><span class="bottom-label"><span class="lang-zh">中国建筑</span><span class="lang-en">Home</span></span></a><a href="https://atlas.zgjz.org/" aria-label="建筑地图 / Atlas"><span class="bottom-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.8 3.1 2.8 13.9 0 17"/><path d="M12 3.5c-2.8 3.1-2.8 13.9 0 17"/></svg></span><span class="bottom-label"><span class="lang-zh">建筑地图</span><span class="lang-en">Atlas</span></span></a><a href="https://people.zgjz.org/" aria-label="建筑人物 / People"><span class="bottom-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.2" r="3.4"/><path d="M5.2 20c.4-4 3.1-6.4 6.8-6.4s6.4 2.4 6.8 6.4"/><path d="M4 20h16"/></svg></span><span class="bottom-label"><span class="lang-zh">建筑人物</span><span class="lang-en">People</span></span></a><a href="https://history.zgjz.org/" aria-label="建筑史 / History"><span class="bottom-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V8.2L12 4l8 4.2V20"/><path d="M7.5 20v-7m4.5 7v-7m4.5 7v-7"/><path d="M3 20h18"/></svg></span><span class="bottom-label"><span class="lang-zh">建筑史</span><span class="lang-en">History</span></span></a><a href="https://learn.zgjz.org/" aria-label="学建筑 / Learning"><span class="bottom-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3.2-.8 6 .1 8 2 2-1.9 4.8-2.8 8-2v13c-3.2-.8-6 .1-8 2-2-1.9-4.8-2.8-8-2z"/><path d="M12 7.5v13"/></svg></span><span class="bottom-label"><span class="lang-zh">学建筑</span><span class="lang-en">Learning</span></span></a><a href="https://life.zgjz.org/" aria-label="生活营造 / Life"><span class="bottom-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c0-5.4 2.6-9.4 7.5-11.4C19.2 15.8 16.4 19.2 12 21Z"/><path d="M12 21C9.3 17 6.6 15 3.5 14.1c.3 4.1 3.2 6.6 8.5 6.9Z"/><path d="M12 21V9"/></svg></span><span class="bottom-label"><span class="lang-zh">生活营造</span><span class="lang-en">Life</span></span></a><a href="./index.html" aria-current="page" aria-label="影像档案 / Images"><span class="bottom-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6.2" width="17" height="13" rx="2"/><circle cx="12" cy="12.7" r="3.2"/><path d="M8.2 6.2 9.5 3.8h5L15.8 6.2"/><path d="M17.2 9.4h.01"/></svg></span><span class="bottom-label"><span class="lang-zh">影像档案</span><span class="lang-en">Images</span></span></a></nav>
+<footer class="site-footer"><div><strong>中国建筑</strong><span>zgjz.org</span></div><p>中国建筑 · 建筑地图 · 建筑人物 · 建筑史 · 学建筑 · 生活营造 · 影像档案</p><small>Open architectural knowledge · 图像版权与许可见影像档案台账</small></footer>
+<script src="assets/app.js?v=2026-12-07-p8"></script>
 </body>
 </html>
