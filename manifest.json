@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T14:51:19.960Z",
+  "generated_at": "2026-12-07T15:08:35.277Z",
   "shard": "archimg",
   "domain": "archimg.zgjz.org",
   "base_url": "https://archimg.zgjz.org",
@@ -75602,6 +75602,7 @@
       "primary_subject": "building",
       "medium": "photo",
       "item_ids": [
+        "retreat-reflection-garden",
         "garden-who-when"
       ],
       "caption_zh": "退思园的水面与曲廊：住宅在东侧，园林在西侧，一道月洞门把日常生活与游赏分开又连起来。",
