@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T14:18:57.009Z",
+  "generated_at": "2026-12-07T14:51:19.960Z",
   "shard": "archimg",
   "domain": "archimg.zgjz.org",
   "base_url": "https://archimg.zgjz.org",
-  "total_assets": 1221,
-  "total_files": 5887,
-  "total_bytes": 862006639,
+  "total_assets": 1231,
+  "total_files": 5955,
+  "total_bytes": 872287282,
   "rights_note": "每张图片的许可与署名见 assets[].license / attribution_text；使用前请保留署名。",
   "assets": [
     {
@@ -1549,6 +1549,105 @@
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/ahmedabad.jpg",
       "notes": "Commons: File:Amdavad Aerial.jpg | original 500x375, downloaded 1920x1440 | licence CC BY 3.0; commercial=yes, modification=yes; FOP/personality rights not separately adjudicated."
+    },
+    {
+      "asset_id": "ahmedabad-pol-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/ahmedabad-pol-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/ahmedabad-pol-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "ahmedabad-pol-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 39730,
+          "sha256": "909cbec785ac0c041f44233b68824c366227ce1f402af85a51abb1b860c04c5b",
+          "url": "https://archimg.zgjz.org/photos/ahmedabad-pol-2026-01-640.avif"
+        },
+        {
+          "name": "ahmedabad-pol-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 63304,
+          "sha256": "1e80665c21edd7f81cee89bcad4edb44c8ce8a2644dbf9137ffb57bcad39297e",
+          "url": "https://archimg.zgjz.org/photos/ahmedabad-pol-2026-01-640.webp"
+        },
+        {
+          "name": "ahmedabad-pol-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 135892,
+          "sha256": "912ab23444f087f13d3799c11d88f58110240001633c515699d581d69c3440a8",
+          "url": "https://archimg.zgjz.org/photos/ahmedabad-pol-2026-01-1280.avif"
+        },
+        {
+          "name": "ahmedabad-pol-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 257843,
+          "sha256": "f31471c705c5da7e91bde296d7dc6c74d5d0ed636d769c7a6256358809efc849",
+          "url": "https://archimg.zgjz.org/photos/ahmedabad-pol-2026-01-1280.jpg"
+        },
+        {
+          "name": "ahmedabad-pol-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 212272,
+          "sha256": "709e89a98743654b4108625ace0cdca92516a7d796a0d62dd42c9cec2323f8a8",
+          "url": "https://archimg.zgjz.org/photos/ahmedabad-pol-2026-01-1280.webp"
+        },
+        {
+          "name": "ahmedabad-pol-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 274726,
+          "sha256": "4817e7165cb5747f82df9f5701723968018fe4bd78f42865f5cbe8b5afd4abb3",
+          "url": "https://archimg.zgjz.org/photos/ahmedabad-pol-2026-01-1920.avif"
+        },
+        {
+          "name": "ahmedabad-pol-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 426666,
+          "sha256": "922d04c68ba132a7bae99f0f737e77043989c204d924de4bded1410da0a77eeb",
+          "url": "https://archimg.zgjz.org/photos/ahmedabad-pol-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 1410433,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "ahmedabad-pol"
+      ],
+      "caption_zh": "艾哈迈达巴德 pol 住宅群：狭窄街巷、木构阳台与雕刻门楼。",
+      "caption_en": "The pols of Ahmedabad: narrow lanes, timber balconies and carved doorways.",
+      "creator": "Riyas16",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "license_evidence": "assets/license-evidence/ahmedabad-pol-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "Riyas16／CC0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/ahmedabad-pol-2026-01.jpg",
+      "notes": "Commons: Facades and Street activities of Desai ni Pol, Khadia, Ahmedabad | original 4000x3000 | FOP/personality rights not separately adjudicated; Commons license verified 2026-12-07."
     },
     {
       "asset_id": "ahwar-of-southern-iraq",
@@ -6091,6 +6190,88 @@
       "notes": "Commons: Australian War Memorial | original 4608x3072"
     },
     {
+      "asset_id": "australian-war-memorial-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/australian-war-memorial-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/australian-war-memorial-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "australian-war-memorial-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 27415,
+          "sha256": "2b1f962259544bc567070e3bac08ada1f8f452a501073f6a1b7223b40df41564",
+          "url": "https://archimg.zgjz.org/photos/australian-war-memorial-2026-01-640.avif"
+        },
+        {
+          "name": "australian-war-memorial-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 39272,
+          "sha256": "bb26a84ceee5637ffae73829a7ab693a31b68df76cee3eea43f111a7098e6209",
+          "url": "https://archimg.zgjz.org/photos/australian-war-memorial-2026-01-640.webp"
+        },
+        {
+          "name": "australian-war-memorial-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 91496,
+          "sha256": "1df1b211c5b76f97d61a2522a963354dfd5218f3fa8d8cac561034a59cd40126",
+          "url": "https://archimg.zgjz.org/photos/australian-war-memorial-2026-01-1280.avif"
+        },
+        {
+          "name": "australian-war-memorial-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 173126,
+          "sha256": "67c1e29d44e4e7d5641b90e575bb97cc8726495fc4b357969ef9c74fc28d1fed",
+          "url": "https://archimg.zgjz.org/photos/australian-war-memorial-2026-01-1280.jpg"
+        },
+        {
+          "name": "australian-war-memorial-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 132558,
+          "sha256": "005c34c5f0d9f6ec74596f55896ed938d27c4b63a3199772ae62118301734b36",
+          "url": "https://archimg.zgjz.org/photos/australian-war-memorial-2026-01-1280.webp"
+        }
+      ],
+      "bytes": 463867,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "australian-war-memorial"
+      ],
+      "caption_zh": "澳大利亚战争纪念馆：穹顶、纪念庭院与两侧拱廊。",
+      "caption_en": "The Australian War Memorial: dome, commemorative courtyard and flanking arcades.",
+      "creator": "Bidgee",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "license_evidence": "assets/license-evidence/australian-war-memorial-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Bidgee／CC BY-SA 3.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/australian-war-memorial-2026-01.jpg",
+      "notes": "Commons: Australian War Memorial in Canberra , Australian Capital Territory . | original 1600x989 | FOP/personality rights not separately adjudicated; Commons license verified 2026-12-07."
+    },
+    {
       "asset_id": "awm-hall-of-memory",
       "home_shard": "archimg",
       "domain": "archimg.zgjz.org",
@@ -6581,6 +6762,105 @@
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/bagan.jpg",
       "notes": "Commons: File:Old Bagan, Myanmar, Bagan plains at sunset.jpg | original 4000x2248, downloaded 3840x2158 | licence CC BY 4.0; commercial=yes, modification=yes; FOP/personality rights not separately adjudicated."
+    },
+    {
+      "asset_id": "bagh-e-shazdeh-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/bagh-e-shazdeh-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/bagh-e-shazdeh-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "bagh-e-shazdeh-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 46086,
+          "sha256": "9e7884eea4ef47ac3a723c51e9ca363e829f2fbb7461d0a469fed428dfaaec1f",
+          "url": "https://archimg.zgjz.org/photos/bagh-e-shazdeh-2026-01-640.avif"
+        },
+        {
+          "name": "bagh-e-shazdeh-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 71552,
+          "sha256": "d0548949f6dd251a1323a7229b03693604885a168e9468f967df07efe8ba9b36",
+          "url": "https://archimg.zgjz.org/photos/bagh-e-shazdeh-2026-01-640.webp"
+        },
+        {
+          "name": "bagh-e-shazdeh-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 186519,
+          "sha256": "d144dd8b1647a4d8f22e9d41ab6eda41631c12df07c2e9e7910803fd2ec0c0e7",
+          "url": "https://archimg.zgjz.org/photos/bagh-e-shazdeh-2026-01-1280.avif"
+        },
+        {
+          "name": "bagh-e-shazdeh-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 290470,
+          "sha256": "d28193ce0a911c1110ea13729e25b92142e5956f20dba47a03c1a56c89e9c951",
+          "url": "https://archimg.zgjz.org/photos/bagh-e-shazdeh-2026-01-1280.jpg"
+        },
+        {
+          "name": "bagh-e-shazdeh-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 290008,
+          "sha256": "7dc92242bbd4f6d129915d9c281799b9c8c2cf6d897176080b4d729f71bb944f",
+          "url": "https://archimg.zgjz.org/photos/bagh-e-shazdeh-2026-01-1280.webp"
+        },
+        {
+          "name": "bagh-e-shazdeh-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 430587,
+          "sha256": "92a180f58442a6dc33dc175122b1350ad279e4e485a5d040676d05a99ddb9251",
+          "url": "https://archimg.zgjz.org/photos/bagh-e-shazdeh-2026-01-1920.avif"
+        },
+        {
+          "name": "bagh-e-shazdeh-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 671234,
+          "sha256": "b9ddd0354284cdb2e6e6c1466799be4313be2d39f684a415fdc95108936c3d1f",
+          "url": "https://archimg.zgjz.org/photos/bagh-e-shazdeh-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 1986456,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "bagh-e-shazdeh"
+      ],
+      "caption_zh": "沙赫扎德花园：水渠轴线、台阶与沙漠绿洲中的凉亭。",
+      "caption_en": "Bagh-e Shazdeh: the water axis, terraces and pavilion in a desert oasis.",
+      "creator": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license_evidence": "assets/license-evidence/bagh-e-shazdeh-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Diego Delso／CC BY-SA 4.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/bagh-e-shazdeh-2026-01.jpg",
+      "notes": "Commons: This is a photo of a monument in Iran identified by the ID | original 8227x5485 | FOP/personality rights not separately adjudicated; Commons license verified 2026-12-07."
     },
     {
       "asset_id": "bagh-i-dilkusha",
@@ -17406,6 +17686,105 @@
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/colosseum-2026-01.jpg",
       "notes": "Commons: Exterior view of the Colosseum (Flavian amphitheatre) in Rome | original 5262x3508 | FOP/personality rights not separately adjudicated; Commons license verified 2026-12-07."
+    },
+    {
+      "asset_id": "connaught-place-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/connaught-place-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/connaught-place-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "connaught-place-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 14353,
+          "sha256": "e3112ed6d2b8a4567a6a7a8f80c4877fc4575ca2384a0ee660d6f7c75448b293",
+          "url": "https://archimg.zgjz.org/photos/connaught-place-2026-01-640.avif"
+        },
+        {
+          "name": "connaught-place-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 18528,
+          "sha256": "9eeb8ff9f59ff1ce985cef90989978eaa534e2e7449a29c0e078a2150032198b",
+          "url": "https://archimg.zgjz.org/photos/connaught-place-2026-01-640.webp"
+        },
+        {
+          "name": "connaught-place-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 38030,
+          "sha256": "547d849ae1f198aadbbe8fd628d7d27890ee35f8b33913011b78e85e237e9f2f",
+          "url": "https://archimg.zgjz.org/photos/connaught-place-2026-01-1280.avif"
+        },
+        {
+          "name": "connaught-place-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 88627,
+          "sha256": "b53108ff0cdfdaf6b374d65e31d1c17602109875b7527f14c985fda26ad235a2",
+          "url": "https://archimg.zgjz.org/photos/connaught-place-2026-01-1280.jpg"
+        },
+        {
+          "name": "connaught-place-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 46084,
+          "sha256": "285f509978e581badc16ad03860faed5bedca9d1ddf1bfb7e32d1b3be32d7959",
+          "url": "https://archimg.zgjz.org/photos/connaught-place-2026-01-1280.webp"
+        },
+        {
+          "name": "connaught-place-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 71821,
+          "sha256": "4037a75b316bf8efe36fd4a80cde48575bc196e4e79bc853260a43c9bd11d58a",
+          "url": "https://archimg.zgjz.org/photos/connaught-place-2026-01-1920.avif"
+        },
+        {
+          "name": "connaught-place-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 89206,
+          "sha256": "dfee092adb2b1327608acda9bd1b5a6047cb185bb2552ccabca6af83dd9d31f5",
+          "url": "https://archimg.zgjz.org/photos/connaught-place-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 366649,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "connaught-place"
+      ],
+      "caption_zh": "德里康诺特广场：连续柱廊与圆形商业街区的步行界面。",
+      "caption_en": "Connaught Place, Delhi: the continuous colonnade of the circular commercial district.",
+      "creator": "Arjuncm3",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "license_evidence": "assets/license-evidence/connaught-place-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Arjuncm3／CC BY-SA 3.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/connaught-place-2026-01.jpg",
+      "notes": "Commons: colonnade of f block building at Connaught place | original 4000x2248 | FOP/personality rights not separately adjudicated; Commons license verified 2026-12-07."
     },
     {
       "asset_id": "constitution-hill-johannesburg",
@@ -33490,6 +33869,105 @@
       "notes": "Commons: File:Hospicio Cabañas, Guadalajara, Jalisco - 14.jpg | original 4025x2264, downloaded 3840x2160 | licence CC BY-SA 4.0; commercial=yes, modification=yes; FOP/personality rights not separately adjudicated."
     },
     {
+      "asset_id": "howrah-bridge-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/howrah-bridge-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/howrah-bridge-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "howrah-bridge-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 13880,
+          "sha256": "f9bdce78568b9c6e3b879a099a4e31babc528c80fc6f8b2b935ccbbb18817aff",
+          "url": "https://archimg.zgjz.org/photos/howrah-bridge-2026-01-640.avif"
+        },
+        {
+          "name": "howrah-bridge-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 19984,
+          "sha256": "afdc93f7484b23e710498348b4c200561f9f30f898293e4bb13a5c38f81ed71c",
+          "url": "https://archimg.zgjz.org/photos/howrah-bridge-2026-01-640.webp"
+        },
+        {
+          "name": "howrah-bridge-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 50664,
+          "sha256": "81981e69fe3a5d0c0ef786dc0cf8c207ccde68513188064f67219bf294e6b0a3",
+          "url": "https://archimg.zgjz.org/photos/howrah-bridge-2026-01-1280.avif"
+        },
+        {
+          "name": "howrah-bridge-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 104604,
+          "sha256": "a6e0206dd7922e020b423b972aeef6fe11ab1a069e95898020afe0ea6d8159c1",
+          "url": "https://archimg.zgjz.org/photos/howrah-bridge-2026-01-1280.jpg"
+        },
+        {
+          "name": "howrah-bridge-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 75978,
+          "sha256": "bd4ee2cd6d65e3ad94ef51b797f200555c489358e277a2f26b24aa2f80b007ec",
+          "url": "https://archimg.zgjz.org/photos/howrah-bridge-2026-01-1280.webp"
+        },
+        {
+          "name": "howrah-bridge-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 155199,
+          "sha256": "e0ec4bbc0eacf545726b44deb8a9c1e70f8315b6395f667c53d7678fc428912d",
+          "url": "https://archimg.zgjz.org/photos/howrah-bridge-2026-01-1920.avif"
+        },
+        {
+          "name": "howrah-bridge-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 319470,
+          "sha256": "4923d4a713aa595538c5ac00a391ff9bf3fdb39ccd55ec20a0c14562fbdb2eb6",
+          "url": "https://archimg.zgjz.org/photos/howrah-bridge-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 739779,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "howrah-bridge"
+      ],
+      "caption_zh": "豪拉大桥：钢桁架悬臂跨越胡格利河。",
+      "caption_en": "Howrah Bridge: steel cantilever trusses spanning the Hooghly River.",
+      "creator": "rajaraman sundaram",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "license_evidence": "assets/license-evidence/howrah-bridge-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：rajaraman sundaram／CC BY 3.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/howrah-bridge-2026-01.jpg",
+      "notes": "Commons: cantilever howrah bridge! kolkatta | original 4608x3456 | FOP/personality rights not separately adjudicated; Commons license verified 2026-12-07."
+    },
+    {
       "asset_id": "huangshan",
       "home_shard": "archimg",
       "domain": "archimg.zgjz.org",
@@ -39311,6 +39789,105 @@
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/kuk-swamp.jpg",
       "notes": "Commons: File:Kuk New Guinea 2002.jpg | original 2664x2108, downloaded 1280x1013 | licence Public domain; commercial=yes, modification=yes; FOP/personality rights not separately adjudicated."
+    },
+    {
+      "asset_id": "kunsthaus-graz-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/kunsthaus-graz-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/kunsthaus-graz-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "kunsthaus-graz-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 43397,
+          "sha256": "a81c4be7e36a0eb79b23beb9079b06f0ee306256ce5fb9225408334688c0a68c",
+          "url": "https://archimg.zgjz.org/photos/kunsthaus-graz-2026-01-640.avif"
+        },
+        {
+          "name": "kunsthaus-graz-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 61334,
+          "sha256": "2c0015d169da9ff72382a14120ee03078723d0d729c739425adf187849f83aef",
+          "url": "https://archimg.zgjz.org/photos/kunsthaus-graz-2026-01-640.webp"
+        },
+        {
+          "name": "kunsthaus-graz-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 152508,
+          "sha256": "2141ab845551e566efce7f80fed4ea2814d00409684f7a763d9e8e2d49856b5f",
+          "url": "https://archimg.zgjz.org/photos/kunsthaus-graz-2026-01-1280.avif"
+        },
+        {
+          "name": "kunsthaus-graz-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 248765,
+          "sha256": "b0f9d34585a6868e2566518dd45752ddc5f59d490dd03513419b6cd785de2864",
+          "url": "https://archimg.zgjz.org/photos/kunsthaus-graz-2026-01-1280.jpg"
+        },
+        {
+          "name": "kunsthaus-graz-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 223864,
+          "sha256": "f28cdeb57ed7723b480c05bc72510bcfdc645db657f2e5934069c4dc930c3420",
+          "url": "https://archimg.zgjz.org/photos/kunsthaus-graz-2026-01-1280.webp"
+        },
+        {
+          "name": "kunsthaus-graz-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 322292,
+          "sha256": "e1923240452946da72358f3247bcf052cc6a941ad34c80b04a859e0e95f67e56",
+          "url": "https://archimg.zgjz.org/photos/kunsthaus-graz-2026-01-1920.avif"
+        },
+        {
+          "name": "kunsthaus-graz-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 480820,
+          "sha256": "36f837c8e4ac994da8d45cb916a0889a316d8042b7774cbe2c019b647fe94432",
+          "url": "https://archimg.zgjz.org/photos/kunsthaus-graz-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 1532980,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "kunsthaus-graz"
+      ],
+      "caption_zh": "格拉茨美术馆：蓝色曲面表皮与屋顶采光体。",
+      "caption_en": "Kunsthaus Graz: the blue curved skin and roof light scoops.",
+      "creator": "Isiwal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license_evidence": "assets/license-evidence/kunsthaus-graz-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Isiwal／CC BY-SA 4.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/kunsthaus-graz-2026-01.jpg",
+      "notes": "Commons: The Kunsthaus Graz (Graz Art Museum) was built in 2003. | original 4434x3325 | FOP/personality rights not separately adjudicated; Commons license verified 2026-12-07."
     },
     {
       "asset_id": "kyoto",
@@ -53262,6 +53839,105 @@
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/p3-b01-great-mosque-bobo-dioulasso.jpg",
       "notes": "Commons: BoboDioulasso-Market | page: Commons search | original 2304x1728 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+    },
+    {
+      "asset_id": "p3-b01-harar-jugol-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/p3-b01-harar-jugol-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/p3-b01-harar-jugol-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "p3-b01-harar-jugol-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 21703,
+          "sha256": "cb63d3add63aabfa465b1ffe4cb46c8cb3c92109b45a60ab58e60623c9442f52",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-harar-jugol-2026-01-640.avif"
+        },
+        {
+          "name": "p3-b01-harar-jugol-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 30374,
+          "sha256": "e9b50a4e5392b1a40b3898f9e095b028ab8a2fcd12c5d95eda08d0359e88c745",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-harar-jugol-2026-01-640.webp"
+        },
+        {
+          "name": "p3-b01-harar-jugol-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 61479,
+          "sha256": "1146738f5bd82d8d3387fdbc6c68c959cba633c316955942a786434546e83396",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-harar-jugol-2026-01-1280.avif"
+        },
+        {
+          "name": "p3-b01-harar-jugol-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 121156,
+          "sha256": "379178831373be4dc7839eeae0c586c62db4326a3785117706495dc03f9ecf2e",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-harar-jugol-2026-01-1280.jpg"
+        },
+        {
+          "name": "p3-b01-harar-jugol-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 86666,
+          "sha256": "fea87b804f7de9f1b955d8d33edb2755f0e87888b948e9fa80825a127b67f6cb",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-harar-jugol-2026-01-1280.webp"
+        },
+        {
+          "name": "p3-b01-harar-jugol-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 109781,
+          "sha256": "bfb3ac6dafe44f62c9aa46407f160fa9bcd26506a7f950bd5d9dd66bd85c70e4",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-harar-jugol-2026-01-1920.avif"
+        },
+        {
+          "name": "p3-b01-harar-jugol-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 160082,
+          "sha256": "e65930764e0d23601063373fb406b62902b0cf569229226cf55ff036a19f164f",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-harar-jugol-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 591241,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "p3-b01-harar-jugol"
+      ],
+      "caption_zh": "哈勒尔朱戈尔：老城清真寺、宣礼塔与密集聚落。",
+      "caption_en": "Harar Jugol: the old city mosque, minarets and dense settlement.",
+      "creator": "Elias Tesfaye (Shagiz Adonay)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license_evidence": "assets/license-evidence/p3-b01-harar-jugol-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Elias Tesfaye (Shagiz Adonay)／CC BY-SA 4.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/p3-b01-harar-jugol-2026-01.jpg",
+      "notes": "Commons: The Grand Jamia Mosque of Harar - Juma Jami The 16th century Grand Mosque though according to local tradition a mosque has stood on the site since the 12th cent | original 6016x4000 | FOP/personality rights not separately adjudicated; Commons license verified 2026-12-07."
     },
     {
       "asset_id": "p3-b01-robben-island",
@@ -73647,6 +74323,105 @@
       "notes": "Commons: Sydney (AU), Queen Victoria Building -- 2019 -- 3580 | page: Queen Victoria Building | original 5539x4154 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
     },
     {
+      "asset_id": "queen-victoria-market-melbourne-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/queen-victoria-market-melbourne-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/queen-victoria-market-melbourne-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "queen-victoria-market-melbourne-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 27917,
+          "sha256": "07321fdf4643578af7d2f9e9b085a99de0e72baae09bc1f576ebdb25f8822c56",
+          "url": "https://archimg.zgjz.org/photos/queen-victoria-market-melbourne-2026-01-640.avif"
+        },
+        {
+          "name": "queen-victoria-market-melbourne-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 40150,
+          "sha256": "5a7103cd9820ac6f90d84a3218f990b4349787f73b457a46f1c67e44f8c68af7",
+          "url": "https://archimg.zgjz.org/photos/queen-victoria-market-melbourne-2026-01-640.webp"
+        },
+        {
+          "name": "queen-victoria-market-melbourne-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 77224,
+          "sha256": "13cefe315da6f8755c2e838b6dc644da3f7fed17a27d9deab2e17b123381028d",
+          "url": "https://archimg.zgjz.org/photos/queen-victoria-market-melbourne-2026-01-1280.avif"
+        },
+        {
+          "name": "queen-victoria-market-melbourne-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 173002,
+          "sha256": "6e76e35ae1f7e59fdbcba1cb269fbf83f0066b2f6b29a0d872bbaade1b273380",
+          "url": "https://archimg.zgjz.org/photos/queen-victoria-market-melbourne-2026-01-1280.jpg"
+        },
+        {
+          "name": "queen-victoria-market-melbourne-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 116376,
+          "sha256": "d0eceb2512f66f249416a27dcae66af8f3527d36b07846e756c2fe1aa94628fe",
+          "url": "https://archimg.zgjz.org/photos/queen-victoria-market-melbourne-2026-01-1280.webp"
+        },
+        {
+          "name": "queen-victoria-market-melbourne-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 138041,
+          "sha256": "3c8ee9654daf0c06f4c4c6128dd52dff714a7f7bad1d7649c3b6ba329eaff6ea",
+          "url": "https://archimg.zgjz.org/photos/queen-victoria-market-melbourne-2026-01-1920.avif"
+        },
+        {
+          "name": "queen-victoria-market-melbourne-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 207294,
+          "sha256": "66f9cf7fce028d4d708013abe17bdf7c1d7fdaff39c90cf15822cfa371b42d6e",
+          "url": "https://archimg.zgjz.org/photos/queen-victoria-market-melbourne-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 780004,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "queen-victoria-market-melbourne"
+      ],
+      "caption_zh": "墨尔本维多利亚女王市场：历史市场立面与开放交易棚。",
+      "caption_en": "Queen Victoria Market, Melbourne: the historic facade and open market sheds.",
+      "creator": "Crisco 1492",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license_evidence": "assets/license-evidence/queen-victoria-market-melbourne-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Crisco 1492／CC BY-SA 4.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/queen-victoria-market-melbourne-2026-01.jpg",
+      "notes": "Commons: Meat and Fish Hall, Queen Victoria Market, Melbourne, 2017-10-29 | original 3597x2636 | FOP/personality rights not separately adjudicated; Commons license verified 2026-12-07."
+    },
+    {
       "asset_id": "qufu-confucius-cemetery",
       "home_shard": "archimg",
       "domain": "archimg.zgjz.org",
@@ -84426,6 +85201,105 @@
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/sudanese-style-mosques-in-northern-cote-d-ivoire.jpg",
       "notes": "Commons: File:Kong3.jpg | original 1665x1084, downloaded 1280x833 | licence CC BY-SA 3.0; commercial=yes, modification=yes; FOP/personality rights not separately adjudicated."
+    },
+    {
+      "asset_id": "suez-canal-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/suez-canal-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/suez-canal-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "suez-canal-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 26932,
+          "sha256": "a35ac787f103f999a539a2acfb58a4610d7883e0ede030afc57d76ab679dc5ea",
+          "url": "https://archimg.zgjz.org/photos/suez-canal-2026-01-640.avif"
+        },
+        {
+          "name": "suez-canal-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 31466,
+          "sha256": "5f06897a1de8f65aa7b94de557a522f518427e7b1acb01ee35a6490767da26af",
+          "url": "https://archimg.zgjz.org/photos/suez-canal-2026-01-640.webp"
+        },
+        {
+          "name": "suez-canal-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 100705,
+          "sha256": "05d3553315a4ea90f22dc6a39a5da9c2d8fb5f0fa606afd327f31ed7bdd941e3",
+          "url": "https://archimg.zgjz.org/photos/suez-canal-2026-01-1280.avif"
+        },
+        {
+          "name": "suez-canal-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 164609,
+          "sha256": "43e7140f45a16a735b875d35fdf5d903b7b80ca4d9df251201decf0d671a0d25",
+          "url": "https://archimg.zgjz.org/photos/suez-canal-2026-01-1280.jpg"
+        },
+        {
+          "name": "suez-canal-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 134670,
+          "sha256": "e5c7d3da288258e34c1fcf9d251bee812fc09acc2d8e48d293600d72ced8ea22",
+          "url": "https://archimg.zgjz.org/photos/suez-canal-2026-01-1280.webp"
+        },
+        {
+          "name": "suez-canal-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 244440,
+          "sha256": "0bf054316681b34c6135e50c04b63783f7877468fe480329dbcbc2cd73f18e76",
+          "url": "https://archimg.zgjz.org/photos/suez-canal-2026-01-1920.avif"
+        },
+        {
+          "name": "suez-canal-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 317830,
+          "sha256": "01af5da1621ce9793ac64ac62c3c98a537e29c8f054e70fc06b96b1c37cec1f5",
+          "url": "https://archimg.zgjz.org/photos/suez-canal-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 1020652,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "suez-canal"
+      ],
+      "caption_zh": "苏伊士运河：塞得港段航道与船队。",
+      "caption_en": "The Suez Canal at Port Said: the waterway and convoy seen from orbit.",
+      "creator": "NASA astronaut",
+      "license": "Public domain",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/suez-canal-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "NASA astronaut／Public domain／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/suez-canal-2026-01.jpg",
+      "notes": "Commons: Port Said and the entrance to the Suez Canal . Photographed from the International Space Station. Ship Traffic on the Suez Canal, Egypt This astronaut photograp | original 2744x2008 | FOP/personality rights not separately adjudicated; Commons license verified 2026-12-07."
     },
     {
       "asset_id": "sukur",
@@ -97802,6 +98676,105 @@
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/zagori.jpg",
       "notes": "Commons: File:Kokoris.jpg | original 900x457, downloaded 500x254 | licence CC BY 3.0; commercial=yes, modification=yes; FOP/personality rights not separately adjudicated."
+    },
+    {
+      "asset_id": "zeitz-mocaa-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/zeitz-mocaa-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/zeitz-mocaa-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "zeitz-mocaa-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 37444,
+          "sha256": "dd318327bf5a943645e503702f2d7c057118bb2709521ba4ec1ac823eb9227f2",
+          "url": "https://archimg.zgjz.org/photos/zeitz-mocaa-2026-01-640.avif"
+        },
+        {
+          "name": "zeitz-mocaa-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 55870,
+          "sha256": "d547b21ed18128a717abfb17f4b757eca2412d76879137f20b0aab67b9082e18",
+          "url": "https://archimg.zgjz.org/photos/zeitz-mocaa-2026-01-640.webp"
+        },
+        {
+          "name": "zeitz-mocaa-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 135843,
+          "sha256": "916147599ab5eba8f17e1a8294c3a869b9978ab2d6dd4ffdc25d4cdd3e45cfb9",
+          "url": "https://archimg.zgjz.org/photos/zeitz-mocaa-2026-01-1280.avif"
+        },
+        {
+          "name": "zeitz-mocaa-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 225726,
+          "sha256": "07acd576b4b3f35b8613b1044c1e295580f27973957a1a212fbd937ca621e1f3",
+          "url": "https://archimg.zgjz.org/photos/zeitz-mocaa-2026-01-1280.jpg"
+        },
+        {
+          "name": "zeitz-mocaa-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 207894,
+          "sha256": "7aa5525a824d36dd7f6c0f8adbab3c31f588687f8c6d1f2bbaaed2b89ab07e5a",
+          "url": "https://archimg.zgjz.org/photos/zeitz-mocaa-2026-01-1280.webp"
+        },
+        {
+          "name": "zeitz-mocaa-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 287661,
+          "sha256": "62bdb46bd822c9335de997377c7bb5e54cdd5d21fa964c26da58af6ecb104b9f",
+          "url": "https://archimg.zgjz.org/photos/zeitz-mocaa-2026-01-1920.avif"
+        },
+        {
+          "name": "zeitz-mocaa-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 438144,
+          "sha256": "3ef5fa8c747c87c24b7063113897dda7a16ff1c979b829b5ba6ffd65e3ad2e41",
+          "url": "https://archimg.zgjz.org/photos/zeitz-mocaa-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 1388582,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "zeitz-mocaa"
+      ],
+      "caption_zh": "蔡茨非洲当代艺术博物馆：筒仓混凝土与玻璃切割体量。",
+      "caption_en": "Zeitz MOCAA: the carved concrete silo and glass volume.",
+      "creator": "Michael Rowe",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license_evidence": "assets/license-evidence/zeitz-mocaa-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Michael Rowe／CC BY-SA 4.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/zeitz-mocaa-2026-01.jpg",
+      "notes": "Commons: Exterior of the Zeitz MOCAA - Museum of Contermporary Art Africa building. | original 4160x3120 | FOP/personality rights not separately adjudicated; Commons license verified 2026-12-07."
     },
     {
       "asset_id": "zhang-kaiji",
