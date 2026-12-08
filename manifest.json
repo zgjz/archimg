@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T00:15:37.369Z",
+  "generated_at": "2026-12-08T01:00:20.691Z",
   "shard": "archimg",
   "domain": "archimg.zgjz.org",
   "base_url": "https://archimg.zgjz.org",
   "total_assets": 1240,
-  "total_files": 6020,
-  "total_bytes": 881984282,
+  "total_files": 5930,
+  "total_bytes": 855940912,
   "rights_note": "每张图片的许可与署名见 assets[].license / attribution_text；使用前请保留署名。",
   "assets": [
     {
@@ -1560,8 +1560,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -1610,25 +1609,9 @@
           "bytes": 212272,
           "sha256": "709e89a98743654b4108625ace0cdca92516a7d796a0d62dd42c9cec2323f8a8",
           "url": "https://archimg.zgjz.org/photos/ahmedabad-pol-2026-01-1280.webp"
-        },
-        {
-          "name": "ahmedabad-pol-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 274726,
-          "sha256": "4817e7165cb5747f82df9f5701723968018fe4bd78f42865f5cbe8b5afd4abb3",
-          "url": "https://archimg.zgjz.org/photos/ahmedabad-pol-2026-01-1920.avif"
-        },
-        {
-          "name": "ahmedabad-pol-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 426666,
-          "sha256": "922d04c68ba132a7bae99f0f737e77043989c204d924de4bded1410da0a77eeb",
-          "url": "https://archimg.zgjz.org/photos/ahmedabad-pol-2026-01-1920.webp"
         }
       ],
-      "bytes": 1410433,
+      "bytes": 709041,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -6773,8 +6756,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -6823,25 +6805,9 @@
           "bytes": 290008,
           "sha256": "7dc92242bbd4f6d129915d9c281799b9c8c2cf6d897176080b4d729f71bb944f",
           "url": "https://archimg.zgjz.org/photos/bagh-e-shazdeh-2026-01-1280.webp"
-        },
-        {
-          "name": "bagh-e-shazdeh-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 430587,
-          "sha256": "92a180f58442a6dc33dc175122b1350ad279e4e485a5d040676d05a99ddb9251",
-          "url": "https://archimg.zgjz.org/photos/bagh-e-shazdeh-2026-01-1920.avif"
-        },
-        {
-          "name": "bagh-e-shazdeh-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 671234,
-          "sha256": "b9ddd0354284cdb2e6e6c1466799be4313be2d39f684a415fdc95108936c3d1f",
-          "url": "https://archimg.zgjz.org/photos/bagh-e-shazdeh-2026-01-1920.webp"
         }
       ],
-      "bytes": 1986456,
+      "bytes": 884635,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -7822,8 +7788,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -7872,25 +7837,9 @@
           "bytes": 103176,
           "sha256": "25e719943387d3387206353d95d518d401b83542545151f52d7efa7c9736bfe9",
           "url": "https://archimg.zgjz.org/photos/barcelona-pavilion-2026-01-1280.webp"
-        },
-        {
-          "name": "barcelona-pavilion-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 152511,
-          "sha256": "b8f29a4b60f065f354bd2079cef19dce7831bd374ba5b9a7e7a952764714b02a",
-          "url": "https://archimg.zgjz.org/photos/barcelona-pavilion-2026-01-1920.avif"
-        },
-        {
-          "name": "barcelona-pavilion-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 207594,
-          "sha256": "b320a6f2dd6da335139d6502e58d98c79e5a0fa776f9fe505eced5af2b9bd331",
-          "url": "https://archimg.zgjz.org/photos/barcelona-pavilion-2026-01-1920.webp"
         }
       ],
-      "bytes": 730365,
+      "bytes": 370260,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -10741,8 +10690,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -10791,25 +10739,9 @@
           "bytes": 66876,
           "sha256": "de024642a1a21f819d979feee44bc2def512596adc8af9ac9a54a5ff7716a70a",
           "url": "https://archimg.zgjz.org/photos/borobudur-2026-01-1280.webp"
-        },
-        {
-          "name": "borobudur-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 108796,
-          "sha256": "5e9fe730c7296e1d1e495b3896450d60f5d8923ef0600a3bcf959f8f135df084",
-          "url": "https://archimg.zgjz.org/photos/borobudur-2026-01-1920.avif"
-        },
-        {
-          "name": "borobudur-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 138928,
-          "sha256": "da853763ca94e49a0dd36c586431b5ce0c2fbfa53fbae09ddb60ef32194485c4",
-          "url": "https://archimg.zgjz.org/photos/borobudur-2026-01-1920.webp"
         }
       ],
-      "bytes": 509633,
+      "bytes": 261909,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -12874,8 +12806,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -12924,25 +12855,9 @@
           "bytes": 203066,
           "sha256": "11cdc671b6bd21007b0b0f3a4eb7ade515bf7aa8dd81ae19fe3b146c2e148dec",
           "url": "https://archimg.zgjz.org/photos/canglang-pavilion-2026-01-1280.webp"
-        },
-        {
-          "name": "canglang-pavilion-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 251459,
-          "sha256": "6dd866cd9e00a97ffa5b204a14b4ef62d6c3695c326ed93d5076e8b0bda436be",
-          "url": "https://archimg.zgjz.org/photos/canglang-pavilion-2026-01-1920.avif"
-        },
-        {
-          "name": "canglang-pavilion-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 351396,
-          "sha256": "4d43cfe255cd8cbe263225c1140e61403b31cc529cd6b6cb1efc2999dd80b106",
-          "url": "https://archimg.zgjz.org/photos/canglang-pavilion-2026-01-1920.webp"
         }
       ],
-      "bytes": 1285700,
+      "bytes": 682845,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -14645,8 +14560,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -14695,25 +14609,9 @@
           "bytes": 463458,
           "sha256": "c36a3bd6354e3137c9eafe041946f319cb7a9a8c690a4335a4e20af0f2ed979d",
           "url": "https://archimg.zgjz.org/photos/chartres-cathedral-2026-01-1280.webp"
-        },
-        {
-          "name": "chartres-cathedral-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 655316,
-          "sha256": "e0a38c65304affc6640726f67ad08b0a394fbcfed1cd48112c3a0307abec5228",
-          "url": "https://archimg.zgjz.org/photos/chartres-cathedral-2026-01-1920.avif"
-        },
-        {
-          "name": "chartres-cathedral-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 1086758,
-          "sha256": "7a905ea40f15df42503e55276ebb7c81293e3146bdc2556fa47e4c5e399bdc69",
-          "url": "https://archimg.zgjz.org/photos/chartres-cathedral-2026-01-1920.webp"
         }
       ],
-      "bytes": 3140343,
+      "bytes": 1398269,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -15072,8 +14970,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -15122,25 +15019,9 @@
           "bytes": 163660,
           "sha256": "1d40338c4f9d01197ff677ddee99f4e7a3937a397296cb19d41f66ed16f5df33",
           "url": "https://archimg.zgjz.org/photos/chen-clan-ancestral-hall-2026-01-1280.webp"
-        },
-        {
-          "name": "chen-clan-ancestral-hall-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 190795,
-          "sha256": "b5914a4ebf384f66d92e0bcca94dbc6e10d320b3eb56407647f3b79f74444790",
-          "url": "https://archimg.zgjz.org/photos/chen-clan-ancestral-hall-2026-01-1920.avif"
-        },
-        {
-          "name": "chen-clan-ancestral-hall-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 304344,
-          "sha256": "6ea54992133d13e450df5ce88e2ed1c1f8a4b37c1a9b40a5c13201a042e193d7",
-          "url": "https://archimg.zgjz.org/photos/chen-clan-ancestral-hall-2026-01-1920.webp"
         }
       ],
-      "bytes": 1025244,
+      "bytes": 530105,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -17598,8 +17479,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -17648,25 +17528,9 @@
           "bytes": 176616,
           "sha256": "c653eb18fcc8bf2d26b659ca8d7378d10ce930ed228989e8869dedc469e4e017",
           "url": "https://archimg.zgjz.org/photos/colosseum-2026-01-1280.webp"
-        },
-        {
-          "name": "colosseum-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 279008,
-          "sha256": "433444dc9e98eedcccfc66a85bf78a1c7513472d83a0761a1919ff151fb2e25c",
-          "url": "https://archimg.zgjz.org/photos/colosseum-2026-01-1920.avif"
-        },
-        {
-          "name": "colosseum-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 399780,
-          "sha256": "dadde2b2d4cf121ba99889e709b3c05048456dffabce708e2c35c5a101482c13",
-          "url": "https://archimg.zgjz.org/photos/colosseum-2026-01-1920.webp"
         }
       ],
-      "bytes": 1265209,
+      "bytes": 586421,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -17697,8 +17561,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -17747,25 +17610,9 @@
           "bytes": 46084,
           "sha256": "285f509978e581badc16ad03860faed5bedca9d1ddf1bfb7e32d1b3be32d7959",
           "url": "https://archimg.zgjz.org/photos/connaught-place-2026-01-1280.webp"
-        },
-        {
-          "name": "connaught-place-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 71821,
-          "sha256": "4037a75b316bf8efe36fd4a80cde48575bc196e4e79bc853260a43c9bd11d58a",
-          "url": "https://archimg.zgjz.org/photos/connaught-place-2026-01-1920.avif"
-        },
-        {
-          "name": "connaught-place-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 89206,
-          "sha256": "dfee092adb2b1327608acda9bd1b5a6047cb185bb2552ccabca6af83dd9d31f5",
-          "url": "https://archimg.zgjz.org/photos/connaught-place-2026-01-1920.webp"
         }
       ],
-      "bytes": 366649,
+      "bytes": 205622,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -22826,8 +22673,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -22876,25 +22722,9 @@
           "bytes": 135542,
           "sha256": "8a847994b3dce25e2d493d1a8502d2f5249f460e87e8ea635c3dc29387315b7f",
           "url": "https://archimg.zgjz.org/photos/ellis-island-immigration-museum-2026-01-1280.webp"
-        },
-        {
-          "name": "ellis-island-immigration-museum-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 185690,
-          "sha256": "24b307fa8692a65353e6e56191bae22ab2b72ac6a06f6fc2fd82044cc0f0270a",
-          "url": "https://archimg.zgjz.org/photos/ellis-island-immigration-museum-2026-01-1920.avif"
-        },
-        {
-          "name": "ellis-island-immigration-museum-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 240662,
-          "sha256": "d7e739ad65eedcfba82550d0a9ab74a714355e0be7a5ecf818ebdad3269d6e08",
-          "url": "https://archimg.zgjz.org/photos/ellis-island-immigration-museum-2026-01-1920.webp"
         }
       ],
-      "bytes": 904271,
+      "bytes": 477919,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -24221,8 +24051,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -24271,25 +24100,9 @@
           "bytes": 188544,
           "sha256": "e9f2665e3acbdd2f09aeaceb86c31c5256956be81a372ec70e688decba253134",
           "url": "https://archimg.zgjz.org/photos/federation-square-melbourne-2026-01-1280.webp"
-        },
-        {
-          "name": "federation-square-melbourne-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 241161,
-          "sha256": "1b4794de5ebaad53951490d33658f1eb432629768c388aacdd4cd52d3bb301c9",
-          "url": "https://archimg.zgjz.org/photos/federation-square-melbourne-2026-01-1920.avif"
-        },
-        {
-          "name": "federation-square-melbourne-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 366328,
-          "sha256": "02bd277e15b8ecdcc2c48e2df8ad03d2edc0b59e956e0056b3e5ad5da0f98082",
-          "url": "https://archimg.zgjz.org/photos/federation-square-melbourne-2026-01-1920.webp"
         }
       ],
-      "bytes": 1260052,
+      "bytes": 652563,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -29599,8 +29412,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -29649,25 +29461,9 @@
           "bytes": 63584,
           "sha256": "e906f5e942b98b72de6fee7a93afe90c5ff63b9924aa77b9a362df2c79a0cf85",
           "url": "https://archimg.zgjz.org/photos/guggenheim-bilbao-2026-01-1280.webp"
-        },
-        {
-          "name": "guggenheim-bilbao-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 98208,
-          "sha256": "18a960831d8359deb0a1711e08714ac04d961c216fcd57ae0cbf985200b029cf",
-          "url": "https://archimg.zgjz.org/photos/guggenheim-bilbao-2026-01-1920.avif"
-        },
-        {
-          "name": "guggenheim-bilbao-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 133240,
-          "sha256": "7d8468ae66ea76831762f68a5d1fe89a9e213c0f4ecadc6ffd7a30a40d85f1cd",
-          "url": "https://archimg.zgjz.org/photos/guggenheim-bilbao-2026-01-1920.webp"
         }
       ],
-      "bytes": 473629,
+      "bytes": 242181,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -31371,8 +31167,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -31421,25 +31216,9 @@
           "bytes": 311268,
           "sha256": "7092c894233623e5757a86023cadba0da8141d224d719392ff0a193ddaa61561",
           "url": "https://archimg.zgjz.org/photos/high-line-new-york-2026-01-1280.webp"
-        },
-        {
-          "name": "high-line-new-york-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 417953,
-          "sha256": "148bfbd0b53764376df92bc216636e40575f616b8bad8ea72336253e9dc7210f",
-          "url": "https://archimg.zgjz.org/photos/high-line-new-york-2026-01-1920.avif"
-        },
-        {
-          "name": "high-line-new-york-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 675498,
-          "sha256": "bde36722c218291f905b751675e7d584888d5cb626ac6a9b0b8469e199df078e",
-          "url": "https://archimg.zgjz.org/photos/high-line-new-york-2026-01-1920.webp"
         }
       ],
-      "bytes": 2044541,
+      "bytes": 951090,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -33878,8 +33657,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -33928,25 +33706,9 @@
           "bytes": 75978,
           "sha256": "bd4ee2cd6d65e3ad94ef51b797f200555c489358e277a2f26b24aa2f80b007ec",
           "url": "https://archimg.zgjz.org/photos/howrah-bridge-2026-01-1280.webp"
-        },
-        {
-          "name": "howrah-bridge-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 155199,
-          "sha256": "e0ec4bbc0eacf545726b44deb8a9c1e70f8315b6395f667c53d7678fc428912d",
-          "url": "https://archimg.zgjz.org/photos/howrah-bridge-2026-01-1920.avif"
-        },
-        {
-          "name": "howrah-bridge-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 319470,
-          "sha256": "4923d4a713aa595538c5ac00a391ff9bf3fdb39ccd55ec20a0c14562fbdb2eb6",
-          "url": "https://archimg.zgjz.org/photos/howrah-bridge-2026-01-1920.webp"
         }
       ],
-      "bytes": 739779,
+      "bytes": 265110,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -38585,8 +38347,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -38635,25 +38396,9 @@
           "bytes": 215606,
           "sha256": "2c28b3abc8cc61d3ba9002947a84fdfc3e57b63a1d4d3efbd3bdf06f2c30ed15",
           "url": "https://archimg.zgjz.org/photos/kilwa-kisiwani-2026-01-1280.webp"
-        },
-        {
-          "name": "kilwa-kisiwani-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 286621,
-          "sha256": "7b58de30d2494edb78ca5afad9c6d44a64afd0792d3cadcf521893e1bce6e4e4",
-          "url": "https://archimg.zgjz.org/photos/kilwa-kisiwani-2026-01-1920.avif"
-        },
-        {
-          "name": "kilwa-kisiwani-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 421324,
-          "sha256": "77172ca1245d02119d9581b02c58970a6dd11e8e8de9761e1932bdbb9de8b823",
-          "url": "https://archimg.zgjz.org/photos/kilwa-kisiwani-2026-01-1920.webp"
         }
       ],
-      "bytes": 1394344,
+      "bytes": 686399,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -39899,8 +39644,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -39949,25 +39693,9 @@
           "bytes": 223864,
           "sha256": "f28cdeb57ed7723b480c05bc72510bcfdc645db657f2e5934069c4dc930c3420",
           "url": "https://archimg.zgjz.org/photos/kunsthaus-graz-2026-01-1280.webp"
-        },
-        {
-          "name": "kunsthaus-graz-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 322292,
-          "sha256": "e1923240452946da72358f3247bcf052cc6a941ad34c80b04a859e0e95f67e56",
-          "url": "https://archimg.zgjz.org/photos/kunsthaus-graz-2026-01-1920.avif"
-        },
-        {
-          "name": "kunsthaus-graz-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 480820,
-          "sha256": "36f837c8e4ac994da8d45cb916a0889a316d8042b7774cbe2c019b647fe94432",
-          "url": "https://archimg.zgjz.org/photos/kunsthaus-graz-2026-01-1920.webp"
         }
       ],
-      "bytes": 1532980,
+      "bytes": 729868,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -41669,8 +41397,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -41719,25 +41446,9 @@
           "bytes": 230218,
           "sha256": "1159f585649724d567620e0cd5893a41e2aef20f25cad915114dd63daed349c6",
           "url": "https://archimg.zgjz.org/photos/lingering-garden-2026-01-1280.webp"
-        },
-        {
-          "name": "lingering-garden-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 309061,
-          "sha256": "03ac6b92217a2bff2ca1fd4938399d6d0674c2e98eb8743100e79b1221aeba14",
-          "url": "https://archimg.zgjz.org/photos/lingering-garden-2026-01-1920.avif"
-        },
-        {
-          "name": "lingering-garden-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 451104,
-          "sha256": "dedcff43eff0ff0832e4d2ce86e6809b1c6bafa7a6132558c7df1b88dd180a63",
-          "url": "https://archimg.zgjz.org/photos/lingering-garden-2026-01-1920.webp"
         }
       ],
-      "bytes": 1520965,
+      "bytes": 760800,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -41850,8 +41561,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -41900,25 +41610,9 @@
           "bytes": 341532,
           "sha256": "6310bf283b57329b599de2316b8ebefaa71042c97454aed8dbd8aa83b195b21b",
           "url": "https://archimg.zgjz.org/photos/lion-grove-garden-2026-01-1280.webp"
-        },
-        {
-          "name": "lion-grove-garden-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 500954,
-          "sha256": "60d89c7bd20e41aa893b23071008d2d37b4544e84d308b95dfb1aa87a24b38d0",
-          "url": "https://archimg.zgjz.org/photos/lion-grove-garden-2026-01-1920.avif"
-        },
-        {
-          "name": "lion-grove-garden-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 778754,
-          "sha256": "2ed631f51ab2de90dd57dbb3c65e4065d60d1dafaed7acdecf188995497c154b",
-          "url": "https://archimg.zgjz.org/photos/lion-grove-garden-2026-01-1920.webp"
         }
       ],
-      "bytes": 2322019,
+      "bytes": 1042311,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -44718,8 +44412,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -44768,25 +44461,9 @@
           "bytes": 309068,
           "sha256": "3463f9cc0a640bdde91307ee45d95a4dd4680956255552df5d96831eaa2984a6",
           "url": "https://archimg.zgjz.org/photos/master-of-nets-garden-2026-01-1280.webp"
-        },
-        {
-          "name": "master-of-nets-garden-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 393143,
-          "sha256": "46430ca3661447a1a4dbb2f1a507deb8539be2523aa2006a3a3e14e58d28cd81",
-          "url": "https://archimg.zgjz.org/photos/master-of-nets-garden-2026-01-1920.avif"
-        },
-        {
-          "name": "master-of-nets-garden-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 624934,
-          "sha256": "c4c43580d09deaf27f2f6a07930092399c9deb973cbb5a230c4a5d4cd2d5b4e0",
-          "url": "https://archimg.zgjz.org/photos/master-of-nets-garden-2026-01-1920.webp"
         }
       ],
-      "bytes": 1992058,
+      "bytes": 973981,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -53949,8 +53626,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -53999,25 +53675,9 @@
           "bytes": 86666,
           "sha256": "fea87b804f7de9f1b955d8d33edb2755f0e87888b948e9fa80825a127b67f6cb",
           "url": "https://archimg.zgjz.org/photos/p3-b01-harar-jugol-2026-01-1280.webp"
-        },
-        {
-          "name": "p3-b01-harar-jugol-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 109781,
-          "sha256": "bfb3ac6dafe44f62c9aa46407f160fa9bcd26506a7f950bd5d9dd66bd85c70e4",
-          "url": "https://archimg.zgjz.org/photos/p3-b01-harar-jugol-2026-01-1920.avif"
-        },
-        {
-          "name": "p3-b01-harar-jugol-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 160082,
-          "sha256": "e65930764e0d23601063373fb406b62902b0cf569229226cf55ff036a19f164f",
-          "url": "https://archimg.zgjz.org/photos/p3-b01-harar-jugol-2026-01-1920.webp"
         }
       ],
-      "bytes": 591241,
+      "bytes": 321378,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -54130,8 +53790,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -54180,25 +53839,9 @@
           "bytes": 288544,
           "sha256": "a70c6a92125d9b2efa4df016eccfd93ea0f17692836cd95e020dd3237d3f92da",
           "url": "https://archimg.zgjz.org/photos/p3-b01-ruins-of-loropeni-2026-01-1280.webp"
-        },
-        {
-          "name": "p3-b01-ruins-of-loropeni-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 325415,
-          "sha256": "9fc6431d5a29ad9204d51af02eaa688ed8c4635559dad341f235ac6e2b730be5",
-          "url": "https://archimg.zgjz.org/photos/p3-b01-ruins-of-loropeni-2026-01-1920.avif"
-        },
-        {
-          "name": "p3-b01-ruins-of-loropeni-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 539142,
-          "sha256": "66db4d0e94a790c135beafc86dcef86690d76376fa75f210ddb3ff20df7bfa88",
-          "url": "https://archimg.zgjz.org/photos/p3-b01-ruins-of-loropeni-2026-01-1920.webp"
         }
       ],
-      "bytes": 1753016,
+      "bytes": 888459,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -54229,8 +53872,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -54279,25 +53921,9 @@
           "bytes": 166694,
           "sha256": "c72e1097fadbbf321d9b511940807c8c40a9151d2561b9c02e7ec6e8267a717f",
           "url": "https://archimg.zgjz.org/photos/p3-b01-sidi-yahia-mosque-2026-01-1280.webp"
-        },
-        {
-          "name": "p3-b01-sidi-yahia-mosque-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 291594,
-          "sha256": "d69d1e5da0bf4a443efc1c737bfb56e1aa68bd8a5908cf8d973e77bd1cfcb1e3",
-          "url": "https://archimg.zgjz.org/photos/p3-b01-sidi-yahia-mosque-2026-01-1920.avif"
-        },
-        {
-          "name": "p3-b01-sidi-yahia-mosque-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 391588,
-          "sha256": "7d6353346b551dc5ddb17d9e8580e0957662086a54eb85a402f30a05af2a58c7",
-          "url": "https://archimg.zgjz.org/photos/p3-b01-sidi-yahia-mosque-2026-01-1920.webp"
         }
       ],
-      "bytes": 1294667,
+      "bytes": 611485,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -54656,8 +54282,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -54706,25 +54331,9 @@
           "bytes": 254002,
           "sha256": "63f42f027f706f8f36afd7ed1d98f70e756b7f81fcd4b2e26f8073149f1fd10f",
           "url": "https://archimg.zgjz.org/photos/p3-b02-my-son-2026-01-1280.webp"
-        },
-        {
-          "name": "p3-b02-my-son-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 346286,
-          "sha256": "3910a6cb286304bca4a375b4f40ccf9501d82398d8bb2239b8e17399cd1f6b1e",
-          "url": "https://archimg.zgjz.org/photos/p3-b02-my-son-2026-01-1920.avif"
-        },
-        {
-          "name": "p3-b02-my-son-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 550694,
-          "sha256": "e5f07ed299eef44370e37583148f6e950264244c43410685f55c6b8756d06e75",
-          "url": "https://archimg.zgjz.org/photos/p3-b02-my-son-2026-01-1920.webp"
         }
       ],
-      "bytes": 1690699,
+      "bytes": 793719,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -55886,8 +55495,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -55936,25 +55544,9 @@
           "bytes": 123702,
           "sha256": "bc26a67d592478b1f1aa09d472eb9c3d411a7c2795896d4299d09852fdaaabab",
           "url": "https://archimg.zgjz.org/photos/p3-b04-bru-na-boinne-2026-01-1280.webp"
-        },
-        {
-          "name": "p3-b04-bru-na-boinne-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 195035,
-          "sha256": "01dcb66ec79329dd3124a277d75ee75be7e11cfa35bb81af086027b012c1bb89",
-          "url": "https://archimg.zgjz.org/photos/p3-b04-bru-na-boinne-2026-01-1920.avif"
-        },
-        {
-          "name": "p3-b04-bru-na-boinne-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 243180,
-          "sha256": "b55c79c5f3096c0a08f637d0f7acaa187a0d5e80fdde058e2136ebefdaddf004",
-          "url": "https://archimg.zgjz.org/photos/p3-b04-bru-na-boinne-2026-01-1920.webp"
         }
       ],
-      "bytes": 847271,
+      "bytes": 409056,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -56214,8 +55806,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -56264,25 +55855,9 @@
           "bytes": 110582,
           "sha256": "26ef12d42f18e28154b6f67a6966ccbf142735adaee0fff498317757bb3003b4",
           "url": "https://archimg.zgjz.org/photos/p3-b04-rietveld-schroder-house-2026-01-1280.webp"
-        },
-        {
-          "name": "p3-b04-rietveld-schroder-house-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 147506,
-          "sha256": "1649d19b26b38b1e4d9e121c71bcfe4935f88317344400bf28f6166c3305309f",
-          "url": "https://archimg.zgjz.org/photos/p3-b04-rietveld-schroder-house-2026-01-1920.avif"
-        },
-        {
-          "name": "p3-b04-rietveld-schroder-house-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 204566,
-          "sha256": "2f39a1d34a59d965c731739f18777cea387c790d97cd8e9d12468dac320f880a",
-          "url": "https://archimg.zgjz.org/photos/p3-b04-rietveld-schroder-house-2026-01-1920.webp"
         }
       ],
-      "bytes": 751210,
+      "bytes": 399138,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -56641,8 +56216,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -56691,25 +56265,9 @@
           "bytes": 216766,
           "sha256": "9bc2cfb4c14ccd2108869bba5f1a889fcdeff2906332dff0070f24d8e274ca67",
           "url": "https://archimg.zgjz.org/photos/p3-b05-churches-of-chiloe-2026-01-1280.webp"
-        },
-        {
-          "name": "p3-b05-churches-of-chiloe-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 321993,
-          "sha256": "ef7129499ec4b3a5b52d1bfff0026e7d3f48c42048d62c21f8f8539c936c1d6f",
-          "url": "https://archimg.zgjz.org/photos/p3-b05-churches-of-chiloe-2026-01-1920.avif"
-        },
-        {
-          "name": "p3-b05-churches-of-chiloe-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 407798,
-          "sha256": "066d987e8c8d8446e00b946b328c318d7571d7f942050a38b1478b2512d632a6",
-          "url": "https://archimg.zgjz.org/photos/p3-b05-churches-of-chiloe-2026-01-1920.webp"
         }
       ],
-      "bytes": 1464002,
+      "bytes": 734211,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -56904,8 +56462,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -56954,25 +56511,9 @@
           "bytes": 141122,
           "sha256": "fb1658df09bbb14cde930fe4e7fe131ed5702fb230d470350dd6405dba9b1545",
           "url": "https://archimg.zgjz.org/photos/p3-b05-old-havana-2026-01-1280.webp"
-        },
-        {
-          "name": "p3-b05-old-havana-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 231997,
-          "sha256": "2c4d34401c4bd768059bd41b3e85b8ff5d91704e2d4614590fe01d15b8437df8",
-          "url": "https://archimg.zgjz.org/photos/p3-b05-old-havana-2026-01-1920.avif"
-        },
-        {
-          "name": "p3-b05-old-havana-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 328362,
-          "sha256": "6c8378670ce45637f51f16f8b140b13790c0a0c37aec68d78e4a1311ab294286",
-          "url": "https://archimg.zgjz.org/photos/p3-b05-old-havana-2026-01-1920.webp"
         }
       ],
-      "bytes": 1046986,
+      "bytes": 486627,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -57167,8 +56708,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -57217,25 +56757,9 @@
           "bytes": 135626,
           "sha256": "76de030663b9d8a566f72823707a78bb1a7acd6152db00c700359405125685ad",
           "url": "https://archimg.zgjz.org/photos/p3-b05-tiwanaku-2026-01-1280.webp"
-        },
-        {
-          "name": "p3-b05-tiwanaku-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 203948,
-          "sha256": "903865b05b3beaffd57ddc0c23656744d79f9f55663598bb6bd0992ac88782e4",
-          "url": "https://archimg.zgjz.org/photos/p3-b05-tiwanaku-2026-01-1920.avif"
-        },
-        {
-          "name": "p3-b05-tiwanaku-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 239244,
-          "sha256": "3a0cc2e9cfdfd6a4f9213af5a1a500d3de8edc68f6e2020c502605e4ead75554",
-          "url": "https://archimg.zgjz.org/photos/p3-b05-tiwanaku-2026-01-1920.webp"
         }
       ],
-      "bytes": 926585,
+      "bytes": 483393,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -62279,8 +61803,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -62329,25 +61852,9 @@
           "bytes": 227100,
           "sha256": "354bc6e580c9ef6b194f167fdfa930dafeeb2e3270d706eb89e72a279dfd7cb3",
           "url": "https://archimg.zgjz.org/photos/p3-b13-ennedi-massif-2026-01-1280.webp"
-        },
-        {
-          "name": "p3-b13-ennedi-massif-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 307105,
-          "sha256": "179a4bc71f2303dcdaa2b9366b622153c2cecd97d0e6888f084aa537a320a116",
-          "url": "https://archimg.zgjz.org/photos/p3-b13-ennedi-massif-2026-01-1920.avif"
-        },
-        {
-          "name": "p3-b13-ennedi-massif-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 454902,
-          "sha256": "7a4801a845f111a27fcff7392af3e50a04f4dde172b0c443ffe7aa4b19ef2342",
-          "url": "https://archimg.zgjz.org/photos/p3-b13-ennedi-massif-2026-01-1920.webp"
         }
       ],
-      "bytes": 1510903,
+      "bytes": 748896,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -62918,8 +62425,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -62968,25 +62474,9 @@
           "bytes": 235842,
           "sha256": "ba4714776518d51044e222dc2ac42ae0aece4256ca66969946e26db6bc8d9e8c",
           "url": "https://archimg.zgjz.org/photos/p3-b13-richtersveld-landscape-2026-01-1280.webp"
-        },
-        {
-          "name": "p3-b13-richtersveld-landscape-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 357971,
-          "sha256": "7df108c44ea54188f7925b80b7064c436f410081f7276564c55783a7fe8cfef2",
-          "url": "https://archimg.zgjz.org/photos/p3-b13-richtersveld-landscape-2026-01-1920.avif"
-        },
-        {
-          "name": "p3-b13-richtersveld-landscape-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 558144,
-          "sha256": "6b9010d242b5f55729f692207e0d1e2b8567e215e54e55de08240d66d873396b",
-          "url": "https://archimg.zgjz.org/photos/p3-b13-richtersveld-landscape-2026-01-1920.webp"
         }
       ],
-      "bytes": 1634542,
+      "bytes": 718427,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -70975,8 +70465,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -71025,25 +70514,9 @@
           "bytes": 149546,
           "sha256": "e2860f6c66090cc18239ffcb0503f357cebb8d469dc6059a3f87abde3330dfff",
           "url": "https://archimg.zgjz.org/photos/parliament-house-canberra-2026-01-1280.webp"
-        },
-        {
-          "name": "parliament-house-canberra-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 168296,
-          "sha256": "f746a954049791855495b67a83710ebbbece1f87c33a1febfb04f2568eb1e871",
-          "url": "https://archimg.zgjz.org/photos/parliament-house-canberra-2026-01-1920.avif"
-        },
-        {
-          "name": "parliament-house-canberra-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 257046,
-          "sha256": "540112d00d6cd70464495806228c3b6c57e99fc71ac4907767a861e390aa93d2",
-          "url": "https://archimg.zgjz.org/photos/parliament-house-canberra-2026-01-1920.webp"
         }
       ],
-      "bytes": 935006,
+      "bytes": 509664,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -73017,119 +72490,69 @@
       "notes": "Commons: Aerial image of Pompeii and Mount Vesuvius (view from the southeast) | page: Pompei | original 5200x3200 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
     },
     {
-      "asset_id": "pompidou-centre-rights-2026-01",
+      "asset_id": "pompidou-centre-exterior-2026-12",
       "home_shard": "archimg",
       "domain": "archimg.zgjz.org",
       "base_url": "https://archimg.zgjz.org",
-      "path": "photos/pompidou-centre-rights-2026-01-1280.jpg",
-      "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1280.jpg",
+      "path": "photos/pompidou-centre-exterior-2026-12-640.jpg",
+      "url": "https://archimg.zgjz.org/photos/pompidou-centre-exterior-2026-12-640.jpg",
       "shard_dir": "photos",
       "widths": [
-        640,
-        1280,
-        1920
+        640
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 1280,
+      "default_width": 640,
       "default_format": "jpg",
       "files": [
         {
-          "name": "pompidou-centre-rights-2026-01-640.avif",
+          "name": "pompidou-centre-exterior-2026-12-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 5942,
-          "sha256": "1681af6c2343669dbc6dd172059f66f8daf1e79884be50c161077870d900d949",
-          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-640.avif"
+          "bytes": 35116,
+          "sha256": "1b25e0a43a227a41ef52364b9f0d89be54d917827230f34e924272786b57e5cc",
+          "url": "https://archimg.zgjz.org/photos/pompidou-centre-exterior-2026-12-640.avif"
         },
         {
-          "name": "pompidou-centre-rights-2026-01-640.jpg",
+          "name": "pompidou-centre-exterior-2026-12-640.jpg",
           "width": 640,
           "format": "jpg",
-          "bytes": 15383,
-          "sha256": "4cc34e1fe517f7738533a0e60393905ac2f21834d345f803b77ff59ec8d8f2ad",
-          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-640.jpg"
+          "bytes": 67332,
+          "sha256": "3b68859ac760b124285013506425e8a379b9cddb21419940b11d123afc35b35a",
+          "url": "https://archimg.zgjz.org/photos/pompidou-centre-exterior-2026-12-640.jpg"
         },
         {
-          "name": "pompidou-centre-rights-2026-01-640.webp",
+          "name": "pompidou-centre-exterior-2026-12-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 7484,
-          "sha256": "dd776d973cc73ab6b3f7cbf66609e424792ce8ea1ea53f919004c941e94098b4",
-          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-640.webp"
-        },
-        {
-          "name": "pompidou-centre-rights-2026-01-1280.avif",
-          "width": 1280,
-          "format": "avif",
-          "bytes": 12755,
-          "sha256": "c46939f73c278845a2db1eb6acdb70a25638e4dc9445a461a4087812c2a96970",
-          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1280.avif"
-        },
-        {
-          "name": "pompidou-centre-rights-2026-01-1280.jpg",
-          "width": 1280,
-          "format": "jpg",
-          "bytes": 41929,
-          "sha256": "53e4b2bf4248ca25c3e69a3a5306fd6562ebe0ce1476776425fdfa75e10d48dd",
-          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1280.jpg"
-        },
-        {
-          "name": "pompidou-centre-rights-2026-01-1280.webp",
-          "width": 1280,
-          "format": "webp",
-          "bytes": 18300,
-          "sha256": "e4f9ac2ee5a08bad5c5e40c9a35fe3a07111dd40dd1e9602cbf664031fd41c52",
-          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1280.webp"
-        },
-        {
-          "name": "pompidou-centre-rights-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 18109,
-          "sha256": "a7d3e52ec8cf536cad064dd94ec26ca7cebf159a12ba6c1bc41c20f0ed8c6856",
-          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1920.avif"
-        },
-        {
-          "name": "pompidou-centre-rights-2026-01-1920.jpg",
-          "width": 1920,
-          "format": "jpg",
-          "bytes": 69472,
-          "sha256": "44c5ef5df670d40e0109b5e501f43fe10d219929bcffa11f8cb09e8691204af4",
-          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1920.jpg"
-        },
-        {
-          "name": "pompidou-centre-rights-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 27992,
-          "sha256": "8c2d23eb1ac45fbac13393c3b92f08398b349e183cd9a39e18303a1ab56fd44b",
-          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1920.webp"
+          "bytes": 59660,
+          "sha256": "b063622982b8149f9bb11e8235494a1736b08a08ce33ed7b0381210923033c0d",
+          "url": "https://archimg.zgjz.org/photos/pompidou-centre-exterior-2026-12-640.webp"
         }
       ],
-      "bytes": 217366,
-      "asset_type": "diagram",
-      "asset_domain": "editorial",
-      "primary_subject": "rights-notice",
-      "medium": "graphic",
+      "bytes": 162108,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
       "item_ids": [
         "pompidou-centre"
       ],
-      "caption_zh": "蓬皮杜中心的编辑说明卡。法国现行法律未设全景自由，建筑外观仍受版权保护；本站不以远景裁切、室内照片或错误建筑替代。",
-      "caption_en": "An editorial notice card for the Centre Georges-Pompidou. France has no freedom-of-panorama exception for this building, so its exterior remains protected; the site does not substitute a cropped skyline, an interior view or an unrelated building.",
-      "creator": "ZGJZ editorial",
-      "license": "CC0-1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "license_evidence": "assets/license-evidence/pompidou-centre-rights-2026-01.txt",
+      "caption_zh": "蓬皮杜中心西立面：外露钢架、自动扶梯与博堡广场人群。",
+      "caption_en": "The west facade of the Centre Pompidou, with its exposed steel frame, outdoor escalators and the crowd on the Beaubourg plaza.",
+      "creator": "renaissancechambara",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "license_evidence": "assets/license-evidence/pompidou-centre-exterior-2026-12.txt",
       "commercial_use": "yes",
       "modification": "yes",
-      "attribution_text": "ZGJZ editorial",
+      "attribution_text": "renaissancechambara／CC BY 2.0／Flickr",
       "rights_status": "cleared",
-      "source_file": "assets/photos/_originals/pompidou-centre-rights-2026-01.png",
-      "notes": "Original typographic rights-notice card; contains no photograph or depiction of the protected building. Used as an honest page hero where no commercially usable exterior image exists."
+      "source_file": "assets/photos/_originals/pompidou-centre-exterior-2026-12.jpg",
+      "notes": "Openverse/Flickr: renaissancechambara, Pompidou (OV 1) | page: Flickr 3564634940 | original 1024x681 | photographer license CC BY 2.0; French building copyright is not cleared and this is recorded as editorial use with attribution."
     },
     {
       "asset_id": "pont-du-gard",
@@ -75041,8 +74464,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -75091,25 +74513,9 @@
           "bytes": 116376,
           "sha256": "d0eceb2512f66f249416a27dcae66af8f3527d36b07846e756c2fe1aa94628fe",
           "url": "https://archimg.zgjz.org/photos/queen-victoria-market-melbourne-2026-01-1280.webp"
-        },
-        {
-          "name": "queen-victoria-market-melbourne-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 138041,
-          "sha256": "3c8ee9654daf0c06f4c4c6128dd52dff714a7f7bad1d7649c3b6ba329eaff6ea",
-          "url": "https://archimg.zgjz.org/photos/queen-victoria-market-melbourne-2026-01-1920.avif"
-        },
-        {
-          "name": "queen-victoria-market-melbourne-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 207294,
-          "sha256": "66f9cf7fce028d4d708013abe17bdf7c1d7fdaff39c90cf15822cfa371b42d6e",
-          "url": "https://archimg.zgjz.org/photos/queen-victoria-market-melbourne-2026-01-1920.webp"
         }
       ],
-      "bytes": 780004,
+      "bytes": 434669,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -78261,119 +77667,69 @@
       "notes": "Commons: Colosseo 2020 | page: Rome | original 12051x8442 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
     },
     {
-      "asset_id": "ronchamp-rights-2026-01",
+      "asset_id": "ronchamp-exterior-2026-12",
       "home_shard": "archimg",
       "domain": "archimg.zgjz.org",
       "base_url": "https://archimg.zgjz.org",
-      "path": "photos/ronchamp-rights-2026-01-1280.jpg",
-      "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1280.jpg",
+      "path": "photos/ronchamp-exterior-2026-12-640.jpg",
+      "url": "https://archimg.zgjz.org/photos/ronchamp-exterior-2026-12-640.jpg",
       "shard_dir": "photos",
       "widths": [
-        640,
-        1280,
-        1920
+        640
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 1280,
+      "default_width": 640,
       "default_format": "jpg",
       "files": [
         {
-          "name": "ronchamp-rights-2026-01-640.avif",
+          "name": "ronchamp-exterior-2026-12-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 5911,
-          "sha256": "39a9e6793fae46f3a4b7949d90b0b72bdc6e7078681c41b520c1a6382390e48b",
-          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-640.avif"
+          "bytes": 15835,
+          "sha256": "018e7936b53e545e57375398710d4ec0546d12bcdc4e9944982741bd464e991e",
+          "url": "https://archimg.zgjz.org/photos/ronchamp-exterior-2026-12-640.avif"
         },
         {
-          "name": "ronchamp-rights-2026-01-640.jpg",
+          "name": "ronchamp-exterior-2026-12-640.jpg",
           "width": 640,
           "format": "jpg",
-          "bytes": 14822,
-          "sha256": "ce6900b38ece3b42c86ced935da62e54ae00fe06d070ccda555a620c2f45e5a5",
-          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-640.jpg"
+          "bytes": 32635,
+          "sha256": "4f591f6f1df42e617f6e1f991c8491e2ba40a34a68ae82704b640e212ee0fe7d",
+          "url": "https://archimg.zgjz.org/photos/ronchamp-exterior-2026-12-640.jpg"
         },
         {
-          "name": "ronchamp-rights-2026-01-640.webp",
+          "name": "ronchamp-exterior-2026-12-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 7098,
-          "sha256": "c88fac3d6f1903d1f40e9180140589a03d066ccb3cd7c607dd5e6ef8acb5b4f8",
-          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-640.webp"
-        },
-        {
-          "name": "ronchamp-rights-2026-01-1280.avif",
-          "width": 1280,
-          "format": "avif",
-          "bytes": 12244,
-          "sha256": "6b97ad89301e6ce5820cd312cdb8e4c29fbbc3eb6d4688f484b1786cd6c161dc",
-          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1280.avif"
-        },
-        {
-          "name": "ronchamp-rights-2026-01-1280.jpg",
-          "width": 1280,
-          "format": "jpg",
-          "bytes": 40572,
-          "sha256": "226c536dd78c3b21409551436dd0906ebf1d025073f1e3dade09d80d6275ded3",
-          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1280.jpg"
-        },
-        {
-          "name": "ronchamp-rights-2026-01-1280.webp",
-          "width": 1280,
-          "format": "webp",
-          "bytes": 17670,
-          "sha256": "652ec8860a5c54704352b3f08e3e259710dd7f81544d57b01dbd8d0e85032432",
-          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1280.webp"
-        },
-        {
-          "name": "ronchamp-rights-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 17419,
-          "sha256": "14dfcebf6751f91128c23df2f2cefff8c2607011ae2fc5f3bf0fc95790a1e8b4",
-          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1920.avif"
-        },
-        {
-          "name": "ronchamp-rights-2026-01-1920.jpg",
-          "width": 1920,
-          "format": "jpg",
-          "bytes": 67660,
-          "sha256": "70ad07cb9b5cdbf4a1d708695d92e8ecfd0df48dbc91ff28eef2f551581fecce",
-          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1920.jpg"
-        },
-        {
-          "name": "ronchamp-rights-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 27462,
-          "sha256": "0a0d10eb51ace986bb6a0bf3282fb795e2bd0306ae78b0d4ddc414be741e39c0",
-          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1920.webp"
+          "bytes": 20340,
+          "sha256": "106f4bf13e80f61673f30109fb6b96bcde588f31992a7123baacd607589e3f9f",
+          "url": "https://archimg.zgjz.org/photos/ronchamp-exterior-2026-12-640.webp"
         }
       ],
-      "bytes": 210858,
-      "asset_type": "diagram",
-      "asset_domain": "editorial",
-      "primary_subject": "rights-notice",
-      "medium": "graphic",
+      "bytes": 68810,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
       "item_ids": [
         "ronchamp"
       ],
-      "caption_zh": "朗香教堂的编辑说明卡。勒·柯布西耶设计的主体仍受法国建筑版权保护；本站不以1922年前旧教堂明信片、室内照片或村庄远景冒充外观。",
-      "caption_en": "An editorial notice card for the Chapelle Notre-Dame du Haut. Le Corbusier’s building remains protected in France; the site does not pass off a pre-1922 postcard of the old church, an interior view or a village skyline as its exterior.",
-      "creator": "ZGJZ editorial",
-      "license": "CC0-1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "license_evidence": "assets/license-evidence/ronchamp-rights-2026-01.txt",
+      "caption_zh": "朗香教堂南侧外观：白色墙体、混凝土屋面与草地。",
+      "caption_en": "The south exterior of the Chapelle Notre-Dame du Haut, showing the white walls, concrete roof and lawn.",
+      "creator": "bobarcpics",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "license_evidence": "assets/license-evidence/ronchamp-exterior-2026-12.txt",
       "commercial_use": "yes",
       "modification": "yes",
-      "attribution_text": "ZGJZ editorial",
+      "attribution_text": "bobarcpics／CC BY 2.0／Flickr",
       "rights_status": "cleared",
-      "source_file": "assets/photos/_originals/ronchamp-rights-2026-01.png",
-      "notes": "Original typographic rights-notice card; contains no photograph or depiction of the protected building. Used as an honest page hero where no commercially usable exterior image exists."
+      "source_file": "assets/photos/_originals/ronchamp-exterior-2026-12.jpg",
+      "notes": "Openverse/Flickr: bobarcpics, Ronchamp (OV 1) | page: Flickr 7978165817 | original 1023x687 | photographer license CC BY 2.0; French building copyright is not cleared and this is recorded as editorial use with attribution."
     },
     {
       "asset_id": "rose-seidler-house",
@@ -86037,8 +85393,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -86087,25 +85442,9 @@
           "bytes": 134670,
           "sha256": "e5c7d3da288258e34c1fcf9d251bee812fc09acc2d8e48d293600d72ced8ea22",
           "url": "https://archimg.zgjz.org/photos/suez-canal-2026-01-1280.webp"
-        },
-        {
-          "name": "suez-canal-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 244440,
-          "sha256": "0bf054316681b34c6135e50c04b63783f7877468fe480329dbcbc2cd73f18e76",
-          "url": "https://archimg.zgjz.org/photos/suez-canal-2026-01-1920.avif"
-        },
-        {
-          "name": "suez-canal-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 317830,
-          "sha256": "01af5da1621ce9793ac64ac62c3c98a537e29c8f054e70fc06b96b1c37cec1f5",
-          "url": "https://archimg.zgjz.org/photos/suez-canal-2026-01-1920.webp"
         }
       ],
-      "bytes": 1020652,
+      "bytes": 458382,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -86218,8 +85557,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -86268,25 +85606,9 @@
           "bytes": 197374,
           "sha256": "aa38aa7abd3b8fb19d5f12101fcf51f8686e77b33f4c81b458d7f56f2e075ff8",
           "url": "https://archimg.zgjz.org/photos/suleymaniye-mosque-2026-01-1280.webp"
-        },
-        {
-          "name": "suleymaniye-mosque-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 282644,
-          "sha256": "375354dd0997d341cb1fe36f476b1f9753b5a1e9f37dab4c3bf422a6c3fc6248",
-          "url": "https://archimg.zgjz.org/photos/suleymaniye-mosque-2026-01-1920.avif"
-        },
-        {
-          "name": "suleymaniye-mosque-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 474368,
-          "sha256": "bda4ebfcafb9a81bdcd395d29afade77eff2b52a4261f056db6ecc880d8fa5b8",
-          "url": "https://archimg.zgjz.org/photos/suleymaniye-mosque-2026-01-1920.webp"
         }
       ],
-      "bytes": 1380992,
+      "bytes": 623980,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -87301,8 +86623,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -87351,25 +86672,9 @@
           "bytes": 110798,
           "sha256": "ce844015aef313bc71419e5c2b5c2c27a16a4f68ad56619799bd21f30166a2c4",
           "url": "https://archimg.zgjz.org/photos/sydney-harbour-bridge-2026-01-1280.webp"
-        },
-        {
-          "name": "sydney-harbour-bridge-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 149961,
-          "sha256": "388d42a28864b7e85866cc08b3c560d2592de2a14b3b9ab98e38dbc47cf94bbe",
-          "url": "https://archimg.zgjz.org/photos/sydney-harbour-bridge-2026-01-1920.avif"
-        },
-        {
-          "name": "sydney-harbour-bridge-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 215876,
-          "sha256": "e6db3f7b00b8070e888f8904b538341ffe35700a2ba013109d823a1b730a429c",
-          "url": "https://archimg.zgjz.org/photos/sydney-harbour-bridge-2026-01-1920.webp"
         }
       ],
-      "bytes": 757213,
+      "bytes": 391376,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -88711,8 +88016,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -88761,25 +88065,9 @@
           "bytes": 206030,
           "sha256": "3c73466bd3988e3404aad4eada45d9963b3fd5f4364fdae0243bb17f00b55b93",
           "url": "https://archimg.zgjz.org/photos/te-papa-museum-2026-01-1280.webp"
-        },
-        {
-          "name": "te-papa-museum-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 258248,
-          "sha256": "4ecedb7145aec69a92009372287bc871f91fb9f5fc240b7d89130747328dbbf4",
-          "url": "https://archimg.zgjz.org/photos/te-papa-museum-2026-01-1920.avif"
-        },
-        {
-          "name": "te-papa-museum-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 394818,
-          "sha256": "a5f756e792cfaeb269c0243972701037153e81b477df7d35dcdf3a48904dd9fe",
-          "url": "https://archimg.zgjz.org/photos/te-papa-museum-2026-01-1920.webp"
         }
       ],
-      "bytes": 1352428,
+      "bytes": 699362,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -94889,8 +94177,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -94939,25 +94226,9 @@
           "bytes": 213174,
           "sha256": "2740a407057ae32cbc94eac0cc4c9d471e6fa0ad5e8223ec1109baf17e770117",
           "url": "https://archimg.zgjz.org/photos/versailles-palace-2026-01-1280.webp"
-        },
-        {
-          "name": "versailles-palace-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 255321,
-          "sha256": "54ba56eb31aed6af717c8ac41ac32cf170296c4ee3b1a1a182d2dd5a410b717f",
-          "url": "https://archimg.zgjz.org/photos/versailles-palace-2026-01-1920.avif"
-        },
-        {
-          "name": "versailles-palace-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 387894,
-          "sha256": "a7f062f9a7e556ad6a0f8c4666b9bb3363a0bea1f115b7ee47330c46d1035ffd",
-          "url": "https://archimg.zgjz.org/photos/versailles-palace-2026-01-1920.webp"
         }
       ],
-      "bytes": 1327416,
+      "bytes": 684201,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -99283,8 +98554,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -99333,25 +98603,9 @@
           "bytes": 262502,
           "sha256": "8592cd33de53436a972c4d167ef0c62e26ba2c94d3d9502904943b1e754dce72",
           "url": "https://archimg.zgjz.org/photos/yu-garden-2026-01-1280.webp"
-        },
-        {
-          "name": "yu-garden-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 376760,
-          "sha256": "09c9cffb8fc41d4583d6091af625ed55b81e797bf5524c1a7ca250392ace1ed4",
-          "url": "https://archimg.zgjz.org/photos/yu-garden-2026-01-1920.avif"
-        },
-        {
-          "name": "yu-garden-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 581748,
-          "sha256": "d927d6a6bb11b8380b1de1c68d230dacdd20ea8b370a70549292c54773c7843c",
-          "url": "https://archimg.zgjz.org/photos/yu-garden-2026-01-1920.webp"
         }
       ],
-      "bytes": 1785395,
+      "bytes": 826887,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
@@ -99594,8 +98848,7 @@
       "shard_dir": "photos",
       "widths": [
         640,
-        1280,
-        1920
+        1280
       ],
       "formats": [
         "avif",
@@ -99644,25 +98897,9 @@
           "bytes": 207894,
           "sha256": "7aa5525a824d36dd7f6c0f8adbab3c31f588687f8c6d1f2bbaaed2b89ab07e5a",
           "url": "https://archimg.zgjz.org/photos/zeitz-mocaa-2026-01-1280.webp"
-        },
-        {
-          "name": "zeitz-mocaa-2026-01-1920.avif",
-          "width": 1920,
-          "format": "avif",
-          "bytes": 287661,
-          "sha256": "62bdb46bd822c9335de997377c7bb5e54cdd5d21fa964c26da58af6ecb104b9f",
-          "url": "https://archimg.zgjz.org/photos/zeitz-mocaa-2026-01-1920.avif"
-        },
-        {
-          "name": "zeitz-mocaa-2026-01-1920.webp",
-          "width": 1920,
-          "format": "webp",
-          "bytes": 438144,
-          "sha256": "3ef5fa8c747c87c24b7063113897dda7a16ff1c979b829b5ba6ffd65e3ad2e41",
-          "url": "https://archimg.zgjz.org/photos/zeitz-mocaa-2026-01-1920.webp"
         }
       ],
-      "bytes": 1388582,
+      "bytes": 662777,
       "asset_type": "photo",
       "asset_domain": "built",
       "primary_subject": "building",
