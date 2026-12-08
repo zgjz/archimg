@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T23:35:02.726Z",
+  "generated_at": "2026-12-08T00:15:37.369Z",
   "shard": "archimg",
   "domain": "archimg.zgjz.org",
   "base_url": "https://archimg.zgjz.org",
-  "total_assets": 1238,
-  "total_files": 6002,
-  "total_bytes": 881556058,
+  "total_assets": 1240,
+  "total_files": 6020,
+  "total_bytes": 881984282,
   "rights_note": "每张图片的许可与署名见 assets[].license / attribution_text；使用前请保留署名。",
   "assets": [
     {
@@ -73017,6 +73017,121 @@
       "notes": "Commons: Aerial image of Pompeii and Mount Vesuvius (view from the southeast) | page: Pompei | original 5200x3200 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
     },
     {
+      "asset_id": "pompidou-centre-rights-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/pompidou-centre-rights-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "pompidou-centre-rights-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 5942,
+          "sha256": "1681af6c2343669dbc6dd172059f66f8daf1e79884be50c161077870d900d949",
+          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-640.avif"
+        },
+        {
+          "name": "pompidou-centre-rights-2026-01-640.jpg",
+          "width": 640,
+          "format": "jpg",
+          "bytes": 15383,
+          "sha256": "4cc34e1fe517f7738533a0e60393905ac2f21834d345f803b77ff59ec8d8f2ad",
+          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-640.jpg"
+        },
+        {
+          "name": "pompidou-centre-rights-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 7484,
+          "sha256": "dd776d973cc73ab6b3f7cbf66609e424792ce8ea1ea53f919004c941e94098b4",
+          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-640.webp"
+        },
+        {
+          "name": "pompidou-centre-rights-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 12755,
+          "sha256": "c46939f73c278845a2db1eb6acdb70a25638e4dc9445a461a4087812c2a96970",
+          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1280.avif"
+        },
+        {
+          "name": "pompidou-centre-rights-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 41929,
+          "sha256": "53e4b2bf4248ca25c3e69a3a5306fd6562ebe0ce1476776425fdfa75e10d48dd",
+          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1280.jpg"
+        },
+        {
+          "name": "pompidou-centre-rights-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 18300,
+          "sha256": "e4f9ac2ee5a08bad5c5e40c9a35fe3a07111dd40dd1e9602cbf664031fd41c52",
+          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1280.webp"
+        },
+        {
+          "name": "pompidou-centre-rights-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 18109,
+          "sha256": "a7d3e52ec8cf536cad064dd94ec26ca7cebf159a12ba6c1bc41c20f0ed8c6856",
+          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1920.avif"
+        },
+        {
+          "name": "pompidou-centre-rights-2026-01-1920.jpg",
+          "width": 1920,
+          "format": "jpg",
+          "bytes": 69472,
+          "sha256": "44c5ef5df670d40e0109b5e501f43fe10d219929bcffa11f8cb09e8691204af4",
+          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1920.jpg"
+        },
+        {
+          "name": "pompidou-centre-rights-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 27992,
+          "sha256": "8c2d23eb1ac45fbac13393c3b92f08398b349e183cd9a39e18303a1ab56fd44b",
+          "url": "https://archimg.zgjz.org/photos/pompidou-centre-rights-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 217366,
+      "asset_type": "diagram",
+      "asset_domain": "editorial",
+      "primary_subject": "rights-notice",
+      "medium": "graphic",
+      "item_ids": [
+        "pompidou-centre"
+      ],
+      "caption_zh": "蓬皮杜中心的编辑说明卡。法国现行法律未设全景自由，建筑外观仍受版权保护；本站不以远景裁切、室内照片或错误建筑替代。",
+      "caption_en": "An editorial notice card for the Centre Georges-Pompidou. France has no freedom-of-panorama exception for this building, so its exterior remains protected; the site does not substitute a cropped skyline, an interior view or an unrelated building.",
+      "creator": "ZGJZ editorial",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence": "assets/license-evidence/pompidou-centre-rights-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "ZGJZ editorial",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/pompidou-centre-rights-2026-01.png",
+      "notes": "Original typographic rights-notice card; contains no photograph or depiction of the protected building. Used as an honest page hero where no commercially usable exterior image exists."
+    },
+    {
       "asset_id": "pont-du-gard",
       "home_shard": "archimg",
       "domain": "archimg.zgjz.org",
@@ -78144,6 +78259,121 @@
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/rome.jpg",
       "notes": "Commons: Colosseo 2020 | page: Rome | original 12051x8442 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+    },
+    {
+      "asset_id": "ronchamp-rights-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/ronchamp-rights-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "ronchamp-rights-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 5911,
+          "sha256": "39a9e6793fae46f3a4b7949d90b0b72bdc6e7078681c41b520c1a6382390e48b",
+          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-640.avif"
+        },
+        {
+          "name": "ronchamp-rights-2026-01-640.jpg",
+          "width": 640,
+          "format": "jpg",
+          "bytes": 14822,
+          "sha256": "ce6900b38ece3b42c86ced935da62e54ae00fe06d070ccda555a620c2f45e5a5",
+          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-640.jpg"
+        },
+        {
+          "name": "ronchamp-rights-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 7098,
+          "sha256": "c88fac3d6f1903d1f40e9180140589a03d066ccb3cd7c607dd5e6ef8acb5b4f8",
+          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-640.webp"
+        },
+        {
+          "name": "ronchamp-rights-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 12244,
+          "sha256": "6b97ad89301e6ce5820cd312cdb8e4c29fbbc3eb6d4688f484b1786cd6c161dc",
+          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1280.avif"
+        },
+        {
+          "name": "ronchamp-rights-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 40572,
+          "sha256": "226c536dd78c3b21409551436dd0906ebf1d025073f1e3dade09d80d6275ded3",
+          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1280.jpg"
+        },
+        {
+          "name": "ronchamp-rights-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 17670,
+          "sha256": "652ec8860a5c54704352b3f08e3e259710dd7f81544d57b01dbd8d0e85032432",
+          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1280.webp"
+        },
+        {
+          "name": "ronchamp-rights-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 17419,
+          "sha256": "14dfcebf6751f91128c23df2f2cefff8c2607011ae2fc5f3bf0fc95790a1e8b4",
+          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1920.avif"
+        },
+        {
+          "name": "ronchamp-rights-2026-01-1920.jpg",
+          "width": 1920,
+          "format": "jpg",
+          "bytes": 67660,
+          "sha256": "70ad07cb9b5cdbf4a1d708695d92e8ecfd0df48dbc91ff28eef2f551581fecce",
+          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1920.jpg"
+        },
+        {
+          "name": "ronchamp-rights-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 27462,
+          "sha256": "0a0d10eb51ace986bb6a0bf3282fb795e2bd0306ae78b0d4ddc414be741e39c0",
+          "url": "https://archimg.zgjz.org/photos/ronchamp-rights-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 210858,
+      "asset_type": "diagram",
+      "asset_domain": "editorial",
+      "primary_subject": "rights-notice",
+      "medium": "graphic",
+      "item_ids": [
+        "ronchamp"
+      ],
+      "caption_zh": "朗香教堂的编辑说明卡。勒·柯布西耶设计的主体仍受法国建筑版权保护；本站不以1922年前旧教堂明信片、室内照片或村庄远景冒充外观。",
+      "caption_en": "An editorial notice card for the Chapelle Notre-Dame du Haut. Le Corbusier’s building remains protected in France; the site does not pass off a pre-1922 postcard of the old church, an interior view or a village skyline as its exterior.",
+      "creator": "ZGJZ editorial",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence": "assets/license-evidence/ronchamp-rights-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "ZGJZ editorial",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/ronchamp-rights-2026-01.png",
+      "notes": "Original typographic rights-notice card; contains no photograph or depiction of the protected building. Used as an honest page hero where no commercially usable exterior image exists."
     },
     {
       "asset_id": "rose-seidler-house",
