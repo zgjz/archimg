@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T02:49:57.450Z",
+  "generated_at": "2026-12-08T04:15:20.944Z",
   "shard": "archimg",
   "domain": "archimg.zgjz.org",
   "base_url": "https://archimg.zgjz.org",
-  "total_assets": 1198,
-  "total_files": 6152,
-  "total_bytes": 913649381,
+  "total_assets": 1196,
+  "total_files": 6146,
+  "total_bytes": 913418463,
   "rights_note": "每张图片的许可与署名见 assets[].license / attribution_text；使用前请保留署名。",
   "assets": [
     {
@@ -71640,71 +71640,6 @@
       "notes": "Commons: Aerial image of Pompeii and Mount Vesuvius (view from the southeast) | page: Pompei | original 5200x3200 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
     },
     {
-      "asset_id": "pompidou-centre-exterior-2026-12",
-      "home_shard": "archimg",
-      "domain": "archimg.zgjz.org",
-      "base_url": "https://archimg.zgjz.org",
-      "path": "photos/pompidou-centre-exterior-2026-12-640.jpg",
-      "url": "https://archimg.zgjz.org/photos/pompidou-centre-exterior-2026-12-640.jpg",
-      "shard_dir": "photos",
-      "widths": [
-        640
-      ],
-      "formats": [
-        "avif",
-        "jpg",
-        "webp"
-      ],
-      "default_width": 640,
-      "default_format": "jpg",
-      "files": [
-        {
-          "name": "pompidou-centre-exterior-2026-12-640.avif",
-          "width": 640,
-          "format": "avif",
-          "bytes": 35116,
-          "sha256": "1b25e0a43a227a41ef52364b9f0d89be54d917827230f34e924272786b57e5cc",
-          "url": "https://archimg.zgjz.org/photos/pompidou-centre-exterior-2026-12-640.avif"
-        },
-        {
-          "name": "pompidou-centre-exterior-2026-12-640.jpg",
-          "width": 640,
-          "format": "jpg",
-          "bytes": 67332,
-          "sha256": "3b68859ac760b124285013506425e8a379b9cddb21419940b11d123afc35b35a",
-          "url": "https://archimg.zgjz.org/photos/pompidou-centre-exterior-2026-12-640.jpg"
-        },
-        {
-          "name": "pompidou-centre-exterior-2026-12-640.webp",
-          "width": 640,
-          "format": "webp",
-          "bytes": 59660,
-          "sha256": "b063622982b8149f9bb11e8235494a1736b08a08ce33ed7b0381210923033c0d",
-          "url": "https://archimg.zgjz.org/photos/pompidou-centre-exterior-2026-12-640.webp"
-        }
-      ],
-      "bytes": 162108,
-      "asset_type": "photo",
-      "asset_domain": "built",
-      "primary_subject": "building",
-      "medium": "photo",
-      "item_ids": [
-        "pompidou-centre"
-      ],
-      "caption_zh": "蓬皮杜中心西立面：外露钢架、自动扶梯与博堡广场人群。",
-      "caption_en": "The west facade of the Centre Pompidou, with its exposed steel frame, outdoor escalators and the crowd on the Beaubourg plaza.",
-      "creator": "renaissancechambara",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "license_evidence": "assets/license-evidence/pompidou-centre-exterior-2026-12.txt",
-      "commercial_use": "yes",
-      "modification": "yes",
-      "attribution_text": "renaissancechambara／CC BY 2.0／Flickr",
-      "rights_status": "cleared",
-      "source_file": "assets/photos/_originals/pompidou-centre-exterior-2026-12.jpg",
-      "notes": "Openverse/Flickr: renaissancechambara, Pompidou (OV 1) | page: Flickr 3564634940 | original 1024x681 | photographer license CC BY 2.0; French building copyright remains with the rights holder; this is a non-commercial editorial architecture commentary published with photographer attribution, an explicit rights-holder notice and a takedown channel."
-    },
-    {
       "asset_id": "pont-du-gard",
       "home_shard": "archimg",
       "domain": "archimg.zgjz.org",
@@ -77033,71 +76968,6 @@
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/rome.jpg",
       "notes": "Commons: Colosseo 2020 | page: Rome | original 12051x8442 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
-    },
-    {
-      "asset_id": "ronchamp-exterior-2026-12",
-      "home_shard": "archimg",
-      "domain": "archimg.zgjz.org",
-      "base_url": "https://archimg.zgjz.org",
-      "path": "photos/ronchamp-exterior-2026-12-640.jpg",
-      "url": "https://archimg.zgjz.org/photos/ronchamp-exterior-2026-12-640.jpg",
-      "shard_dir": "photos",
-      "widths": [
-        640
-      ],
-      "formats": [
-        "avif",
-        "jpg",
-        "webp"
-      ],
-      "default_width": 640,
-      "default_format": "jpg",
-      "files": [
-        {
-          "name": "ronchamp-exterior-2026-12-640.avif",
-          "width": 640,
-          "format": "avif",
-          "bytes": 15835,
-          "sha256": "018e7936b53e545e57375398710d4ec0546d12bcdc4e9944982741bd464e991e",
-          "url": "https://archimg.zgjz.org/photos/ronchamp-exterior-2026-12-640.avif"
-        },
-        {
-          "name": "ronchamp-exterior-2026-12-640.jpg",
-          "width": 640,
-          "format": "jpg",
-          "bytes": 32635,
-          "sha256": "4f591f6f1df42e617f6e1f991c8491e2ba40a34a68ae82704b640e212ee0fe7d",
-          "url": "https://archimg.zgjz.org/photos/ronchamp-exterior-2026-12-640.jpg"
-        },
-        {
-          "name": "ronchamp-exterior-2026-12-640.webp",
-          "width": 640,
-          "format": "webp",
-          "bytes": 20340,
-          "sha256": "106f4bf13e80f61673f30109fb6b96bcde588f31992a7123baacd607589e3f9f",
-          "url": "https://archimg.zgjz.org/photos/ronchamp-exterior-2026-12-640.webp"
-        }
-      ],
-      "bytes": 68810,
-      "asset_type": "photo",
-      "asset_domain": "built",
-      "primary_subject": "building",
-      "medium": "photo",
-      "item_ids": [
-        "ronchamp"
-      ],
-      "caption_zh": "朗香教堂南侧外观：白色墙体、混凝土屋面与草地。",
-      "caption_en": "The south exterior of the Chapelle Notre-Dame du Haut, showing the white walls, concrete roof and lawn.",
-      "creator": "bobarcpics",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "license_evidence": "assets/license-evidence/ronchamp-exterior-2026-12.txt",
-      "commercial_use": "yes",
-      "modification": "yes",
-      "attribution_text": "bobarcpics／CC BY 2.0／Flickr",
-      "rights_status": "cleared",
-      "source_file": "assets/photos/_originals/ronchamp-exterior-2026-12.jpg",
-      "notes": "Openverse/Flickr: bobarcpics, Ronchamp (OV 1) | page: Flickr 7978165817 | original 1023x687 | photographer license CC BY 2.0; French building copyright remains with the rights holder; this is a non-commercial editorial architecture commentary published with photographer attribution, an explicit rights-holder notice and a takedown channel."
     },
     {
       "asset_id": "rose-seidler-house",
