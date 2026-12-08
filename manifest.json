@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T15:08:35.277Z",
+  "generated_at": "2026-12-07T23:35:02.726Z",
   "shard": "archimg",
   "domain": "archimg.zgjz.org",
   "base_url": "https://archimg.zgjz.org",
-  "total_assets": 1231,
-  "total_files": 5955,
-  "total_bytes": 872287282,
+  "total_assets": 1238,
+  "total_files": 6002,
+  "total_bytes": 881556058,
   "rights_note": "每张图片的许可与署名见 assets[].license / attribution_text；使用前请保留署名。",
   "assets": [
     {
@@ -38576,6 +38576,105 @@
       "notes": "Commons: File:Khirokitia2.jpg | original 2609x1733, downloaded 1920x1275 | licence CC BY-SA 3.0; commercial=yes, modification=yes; FOP/personality rights not separately adjudicated."
     },
     {
+      "asset_id": "kilwa-kisiwani-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/kilwa-kisiwani-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/kilwa-kisiwani-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "kilwa-kisiwani-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 40014,
+          "sha256": "d1147f61432e07b6729dc1eb235779b0f4dda1a9f62fd9b53b6f938f843bf43f",
+          "url": "https://archimg.zgjz.org/photos/kilwa-kisiwani-2026-01-640.avif"
+        },
+        {
+          "name": "kilwa-kisiwani-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 58058,
+          "sha256": "c69ab01f6e64fa3b4cbe7037219d8841438eb5c7a9032686c1b100a10b98b31f",
+          "url": "https://archimg.zgjz.org/photos/kilwa-kisiwani-2026-01-640.webp"
+        },
+        {
+          "name": "kilwa-kisiwani-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 147884,
+          "sha256": "ed994e4938c5fa0206823d5b4deac960634df90ae04141412a5e73fb3b01e7d1",
+          "url": "https://archimg.zgjz.org/photos/kilwa-kisiwani-2026-01-1280.avif"
+        },
+        {
+          "name": "kilwa-kisiwani-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 224837,
+          "sha256": "f32adc57ff7029981711442ab548ae0d6707e8ad3be5ff459026173415a3abca",
+          "url": "https://archimg.zgjz.org/photos/kilwa-kisiwani-2026-01-1280.jpg"
+        },
+        {
+          "name": "kilwa-kisiwani-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 215606,
+          "sha256": "2c28b3abc8cc61d3ba9002947a84fdfc3e57b63a1d4d3efbd3bdf06f2c30ed15",
+          "url": "https://archimg.zgjz.org/photos/kilwa-kisiwani-2026-01-1280.webp"
+        },
+        {
+          "name": "kilwa-kisiwani-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 286621,
+          "sha256": "7b58de30d2494edb78ca5afad9c6d44a64afd0792d3cadcf521893e1bce6e4e4",
+          "url": "https://archimg.zgjz.org/photos/kilwa-kisiwani-2026-01-1920.avif"
+        },
+        {
+          "name": "kilwa-kisiwani-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 421324,
+          "sha256": "77172ca1245d02119d9581b02c58970a6dd11e8e8de9761e1932bdbb9de8b823",
+          "url": "https://archimg.zgjz.org/photos/kilwa-kisiwani-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 1394344,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "kilwa-kisiwani"
+      ],
+      "caption_zh": "基尔瓦基西瓦尼大清真寺遗址的穹顶与拱门。珊瑚石砌筑的连续穹顶面向印度洋，见证这座斯瓦希里贸易城市在中世纪的繁荣。",
+      "caption_en": "The domes and arches of the Great Mosque of Kilwa Kisiwani. Built of coral stone, the mosque overlooked the Indian Ocean and testifies to the prosperity of this Swahili trading city in the Middle Ages.",
+      "creator": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "license_evidence": "assets/license-evidence/kilwa-kisiwani-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Ron Van Oers／CC BY-SA 3.0 igo／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/kilwa-kisiwani-2026-01.jpg",
+      "notes": "Commons: Kilwa Kisiwani | original 3008x2000; P14 direct-image selection 2026-12-08; FOP/personality rights not separately adjudicated."
+    },
+    {
       "asset_id": "kimbell-interior",
       "home_shard": "archimg",
       "domain": "archimg.zgjz.org",
@@ -54022,6 +54121,204 @@
       "notes": "Commons: Robben Island-113362 | page: Commons search | original 2048x1536 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
     },
     {
+      "asset_id": "p3-b01-ruins-of-loropeni-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/p3-b01-ruins-of-loropeni-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/p3-b01-ruins-of-loropeni-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "p3-b01-ruins-of-loropeni-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 51057,
+          "sha256": "def6d3240973390b22d1c9ba7943509f948345d307073cc2acb1e88ff4b1e5ea",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-ruins-of-loropeni-2026-01-640.avif"
+        },
+        {
+          "name": "p3-b01-ruins-of-loropeni-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 82876,
+          "sha256": "066348ebfdcf680a7eea01ea55ef78ecd34c9e1002187df5bc633b37f707fca6",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-ruins-of-loropeni-2026-01-640.webp"
+        },
+        {
+          "name": "p3-b01-ruins-of-loropeni-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 176332,
+          "sha256": "bf052c71c861cda93b46e29949f430d9b87d5c8f0fdeeb17419483dc0022be7e",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-ruins-of-loropeni-2026-01-1280.avif"
+        },
+        {
+          "name": "p3-b01-ruins-of-loropeni-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 289650,
+          "sha256": "a3fb291b89a481dd59b89e8fa172972f378055897a4e22da8d8fbb667fdd68f4",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-ruins-of-loropeni-2026-01-1280.jpg"
+        },
+        {
+          "name": "p3-b01-ruins-of-loropeni-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 288544,
+          "sha256": "a70c6a92125d9b2efa4df016eccfd93ea0f17692836cd95e020dd3237d3f92da",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-ruins-of-loropeni-2026-01-1280.webp"
+        },
+        {
+          "name": "p3-b01-ruins-of-loropeni-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 325415,
+          "sha256": "9fc6431d5a29ad9204d51af02eaa688ed8c4635559dad341f235ac6e2b730be5",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-ruins-of-loropeni-2026-01-1920.avif"
+        },
+        {
+          "name": "p3-b01-ruins-of-loropeni-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 539142,
+          "sha256": "66db4d0e94a790c135beafc86dcef86690d76376fa75f210ddb3ff20df7bfa88",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-ruins-of-loropeni-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 1753016,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "p3-b01-ruins-of-loropeni"
+      ],
+      "caption_zh": "洛罗佩尼遗址的红土石墙。墙体以当地石块干砌，围合出西非热带草原上的古代聚落；这里曾是连接森林地带与尼日尔河湾的贸易节点。",
+      "caption_en": "Laterite stone walls at the Ruins of Loropéni. The dry-stone enclosure formed part of an ancient settlement in the West African savanna and a trading node between the forest zone and the Niger Bend.",
+      "creator": "Rik Schuiling / TropCrop-TCS",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license_evidence": "assets/license-evidence/p3-b01-ruins-of-loropeni-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Rik Schuiling / TropCrop-TCS／CC BY-SA 4.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/p3-b01-ruins-of-loropeni-2026-01.jpg",
+      "notes": "Commons: Remains of defensive walls at the Ruins of Loropéni (May 2016) | original 3591x2394; P14 direct-image selection 2026-12-08; FOP/personality rights not separately adjudicated."
+    },
+    {
+      "asset_id": "p3-b01-sidi-yahia-mosque-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/p3-b01-sidi-yahia-mosque-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/p3-b01-sidi-yahia-mosque-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "p3-b01-sidi-yahia-mosque-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 41467,
+          "sha256": "3245da1fa7d0d2723463b8228e3be1faaac0dfddd47999ccea75bbdcdf1d2c83",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-sidi-yahia-mosque-2026-01-640.avif"
+        },
+        {
+          "name": "p3-b01-sidi-yahia-mosque-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 52800,
+          "sha256": "001c4ce052cfbb21fdaeaeea78986b8cd0a22f96c01477120ba4d7af18984495",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-sidi-yahia-mosque-2026-01-640.webp"
+        },
+        {
+          "name": "p3-b01-sidi-yahia-mosque-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 125425,
+          "sha256": "c96d68bcbf98f0452fbf136f5d7dfc49f2392b85917d1ef7462389deeb049968",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-sidi-yahia-mosque-2026-01-1280.avif"
+        },
+        {
+          "name": "p3-b01-sidi-yahia-mosque-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 225099,
+          "sha256": "97ef6b09f1377a4130e3eec1875cf4a46f993b4668bbad213110b93ecf7ca6df",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-sidi-yahia-mosque-2026-01-1280.jpg"
+        },
+        {
+          "name": "p3-b01-sidi-yahia-mosque-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 166694,
+          "sha256": "c72e1097fadbbf321d9b511940807c8c40a9151d2561b9c02e7ec6e8267a717f",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-sidi-yahia-mosque-2026-01-1280.webp"
+        },
+        {
+          "name": "p3-b01-sidi-yahia-mosque-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 291594,
+          "sha256": "d69d1e5da0bf4a443efc1c737bfb56e1aa68bd8a5908cf8d973e77bd1cfcb1e3",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-sidi-yahia-mosque-2026-01-1920.avif"
+        },
+        {
+          "name": "p3-b01-sidi-yahia-mosque-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 391588,
+          "sha256": "7d6353346b551dc5ddb17d9e8580e0957662086a54eb85a402f30a05af2a58c7",
+          "url": "https://archimg.zgjz.org/photos/p3-b01-sidi-yahia-mosque-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 1294667,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "p3-b01-sidi-yahia-mosque"
+      ],
+      "caption_zh": "西迪·叶海亚清真寺的泥筑尖塔与扶壁。塔身插满木椽，是通布图土坯建筑的典型做法；该寺与津加里贝尔、桑科尔清真寺共同构成廷巴克图的大学建筑群。",
+      "caption_en": "The earthen minaret and buttresses of the Sidi Yahia Mosque. Timber beams project from the mud-brick tower in a characteristic Timbuktu construction; together with the Djinguereber and Sankore mosques, it formed the architectural ensemble of the University of Timbuktu.",
+      "creator": "Angeline A. van Achterberg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license_evidence": "assets/license-evidence/p3-b01-sidi-yahia-mosque-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Angeline A. van Achterberg／CC BY-SA 4.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/p3-b01-sidi-yahia-mosque-2026-01.jpg",
+      "notes": "Commons: The Sidi Yahya Mosque with a tomb, a wall and the entrance to the Koranic school. A sign with, among other things, text \"MSAC\". The Djinguereber, Sankoré and Si | original 4555x6756; P14 direct-image selection 2026-12-08; FOP/personality rights not separately adjudicated."
+    },
+    {
       "asset_id": "p3-b01-tiya-stelae",
       "home_shard": "archimg",
       "domain": "archimg.zgjz.org",
@@ -55578,6 +55875,105 @@
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/p3-b04-belem-tower.jpg",
       "notes": "Commons: Torre Belém April 2009-4a | page: Belém Tower | original 5035x4805 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+    },
+    {
+      "asset_id": "p3-b04-bru-na-boinne-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/p3-b04-bru-na-boinne-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/p3-b04-bru-na-boinne-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "p3-b04-bru-na-boinne-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 21790,
+          "sha256": "509e0e6dc34a236e5a46ef0aa77d8c9db5ccc760ea3597489e250bc1f6e85d74",
+          "url": "https://archimg.zgjz.org/photos/p3-b04-bru-na-boinne-2026-01-640.avif"
+        },
+        {
+          "name": "p3-b04-bru-na-boinne-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 28912,
+          "sha256": "f776594cd05d1992116b6a9f19c9119db146f84bafe481f00f5d4cf3f5066595",
+          "url": "https://archimg.zgjz.org/photos/p3-b04-bru-na-boinne-2026-01-640.webp"
+        },
+        {
+          "name": "p3-b04-bru-na-boinne-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 91967,
+          "sha256": "c150efe677bf87852297df3e29ea2708fe93416645a3f56f797a39ca9768be10",
+          "url": "https://archimg.zgjz.org/photos/p3-b04-bru-na-boinne-2026-01-1280.avif"
+        },
+        {
+          "name": "p3-b04-bru-na-boinne-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 142685,
+          "sha256": "1c3571f3486fdf3dce5c80526c8f31ed1d6ae56ffbcc28562e307b58ac356e35",
+          "url": "https://archimg.zgjz.org/photos/p3-b04-bru-na-boinne-2026-01-1280.jpg"
+        },
+        {
+          "name": "p3-b04-bru-na-boinne-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 123702,
+          "sha256": "bc26a67d592478b1f1aa09d472eb9c3d411a7c2795896d4299d09852fdaaabab",
+          "url": "https://archimg.zgjz.org/photos/p3-b04-bru-na-boinne-2026-01-1280.webp"
+        },
+        {
+          "name": "p3-b04-bru-na-boinne-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 195035,
+          "sha256": "01dcb66ec79329dd3124a277d75ee75be7e11cfa35bb81af086027b012c1bb89",
+          "url": "https://archimg.zgjz.org/photos/p3-b04-bru-na-boinne-2026-01-1920.avif"
+        },
+        {
+          "name": "p3-b04-bru-na-boinne-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 243180,
+          "sha256": "b55c79c5f3096c0a08f637d0f7acaa187a0d5e80fdde058e2136ebefdaddf004",
+          "url": "https://archimg.zgjz.org/photos/p3-b04-bru-na-boinne-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 847271,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "p3-b04-bru-na-boinne"
+      ],
+      "caption_zh": "纽格莱奇通道墓的覆土石冢与入口。石冢直径约85米，入口上方的箱形开口在冬至日出时把光线引入墓室。",
+      "caption_en": "The turf-covered mound and entrance of the Newgrange passage tomb. About 85 metres in diameter, the mound has a roof-box above the entrance that admits the midwinter sunrise into the chamber.",
+      "creator": "Barbara y Eugenio - https://www.flickr.com/photos/12482011@N00",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "license_evidence": "assets/license-evidence/p3-b04-bru-na-boinne-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Barbara y Eugenio - https://www.flickr.com/photos/12482011@N00／CC BY 2.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/p3-b04-bru-na-boinne-2026-01.jpg",
+      "notes": "Commons: Visita Rodrigo y Pamela, feb 2007 - BrÃº na BÃ³inne - Newgrange , Irlanda | original 2592x1944; P14 direct-image selection 2026-12-08; FOP/personality rights not separately adjudicated."
     },
     {
       "asset_id": "p3-b04-malbork-castle",
@@ -61874,6 +62270,105 @@
       "notes": "Commons: Asmara Montage | page: Asmara | original 1876x2408 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
     },
     {
+      "asset_id": "p3-b13-ennedi-massif-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/p3-b13-ennedi-massif-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/p3-b13-ennedi-massif-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "p3-b13-ennedi-massif-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 46519,
+          "sha256": "c235eeec415f3888204821fa66f0d4f149910bff7d6ec4238a2e3d38c07ffcdf",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-ennedi-massif-2026-01-640.avif"
+        },
+        {
+          "name": "p3-b13-ennedi-massif-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 68838,
+          "sha256": "536332ca0b98e94cafb2a004d61a2c04f7806ccec0a1d16ae85ac02f124f24b7",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-ennedi-massif-2026-01-640.webp"
+        },
+        {
+          "name": "p3-b13-ennedi-massif-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 155106,
+          "sha256": "7660a378ca38bb37569410d6ab53088d8ada3689fe7dcfbcf886ae0efb422812",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-ennedi-massif-2026-01-1280.avif"
+        },
+        {
+          "name": "p3-b13-ennedi-massif-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 251333,
+          "sha256": "55183ba11c0965b5151e4ed3a32073e5e1a338ef35e1eb9cffdbbd943f334b8e",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-ennedi-massif-2026-01-1280.jpg"
+        },
+        {
+          "name": "p3-b13-ennedi-massif-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 227100,
+          "sha256": "354bc6e580c9ef6b194f167fdfa930dafeeb2e3270d706eb89e72a279dfd7cb3",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-ennedi-massif-2026-01-1280.webp"
+        },
+        {
+          "name": "p3-b13-ennedi-massif-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 307105,
+          "sha256": "179a4bc71f2303dcdaa2b9366b622153c2cecd97d0e6888f084aa537a320a116",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-ennedi-massif-2026-01-1920.avif"
+        },
+        {
+          "name": "p3-b13-ennedi-massif-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 454902,
+          "sha256": "7a4801a845f111a27fcff7392af3e50a04f4dde172b0c443ffe7aa4b19ef2342",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-ennedi-massif-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 1510903,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "p3-b13-ennedi-massif"
+      ],
+      "caption_zh": "恩内迪山地中的 Guelta Maya 峡谷与水潭。砂岩峭壁与季节性水潭构成撒哈拉南缘的自然—文化景观，岩壁上保存着大量史前岩画。",
+      "caption_en": "The Guelta Maya canyon and pool in the Ennedi Massif. Sandstone cliffs and seasonal water form a natural-cultural landscape on the southern edge of the Sahara, where the rock shelters preserve extensive prehistoric rock art.",
+      "creator": "Sven.oehm",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license_evidence": "assets/license-evidence/p3-b13-ennedi-massif-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Sven.oehm／CC BY-SA 4.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/p3-b13-ennedi-massif-2026-01.jpg",
+      "notes": "Commons: Blick auf die Guelta Maya, aufgenommen 2013, Sven Oehm | original 3888x2592; P14 direct-image selection 2026-12-08; FOP/personality rights not separately adjudicated."
+    },
+    {
       "asset_id": "p3-b13-grand-bassam",
       "home_shard": "archimg",
       "domain": "archimg.zgjz.org",
@@ -62412,6 +62907,105 @@
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/p3-b13-osun-osogbo-sacred-grove.jpg",
       "notes": "Commons: Osun groove Osogbo | page: Osun-Osogbo | original 2048x1856 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+    },
+    {
+      "asset_id": "p3-b13-richtersveld-landscape-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/p3-b13-richtersveld-landscape-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/p3-b13-richtersveld-landscape-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "p3-b13-richtersveld-landscape-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 35020,
+          "sha256": "499b34158080543ee2d830f16d96f02e52f10d258d47622869af46917caff2ba",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-richtersveld-landscape-2026-01-640.avif"
+        },
+        {
+          "name": "p3-b13-richtersveld-landscape-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 56022,
+          "sha256": "f5a3b4068197227fbd3b656ab6c151cf488cf780ac3dbf02380ff93dd2f2c8df",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-richtersveld-landscape-2026-01-640.webp"
+        },
+        {
+          "name": "p3-b13-richtersveld-landscape-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 149418,
+          "sha256": "8a8cd167f61b492e0925bab61944080a9d417af3ae8dabb34fd343672361e71b",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-richtersveld-landscape-2026-01-1280.avif"
+        },
+        {
+          "name": "p3-b13-richtersveld-landscape-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 242125,
+          "sha256": "1829a2d7a5aeaf96c4a9fdc30084abbce7de33429ffcc0651f2b101d379772ac",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-richtersveld-landscape-2026-01-1280.jpg"
+        },
+        {
+          "name": "p3-b13-richtersveld-landscape-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 235842,
+          "sha256": "ba4714776518d51044e222dc2ac42ae0aece4256ca66969946e26db6bc8d9e8c",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-richtersveld-landscape-2026-01-1280.webp"
+        },
+        {
+          "name": "p3-b13-richtersveld-landscape-2026-01-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 357971,
+          "sha256": "7df108c44ea54188f7925b80b7064c436f410081f7276564c55783a7fe8cfef2",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-richtersveld-landscape-2026-01-1920.avif"
+        },
+        {
+          "name": "p3-b13-richtersveld-landscape-2026-01-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 558144,
+          "sha256": "6b9010d242b5f55729f692207e0d1e2b8567e215e54e55de08240d66d873396b",
+          "url": "https://archimg.zgjz.org/photos/p3-b13-richtersveld-landscape-2026-01-1920.webp"
+        }
+      ],
+      "bytes": 1634542,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "p3-b13-richtersveld-landscape"
+      ],
+      "caption_zh": "理查德斯维德文化植物景观中的干旱山地与多肉植被。当地纳马社区以季节性放牧维持这片半沙漠景观，该地于2007年列入世界遗产。",
+      "caption_en": "Arid mountains and succulent vegetation in the Richtersveld Cultural and Botanical Landscape. Seasonal grazing by the local Nama community sustains this semi-desert landscape, inscribed as a World Heritage Site in 2007.",
+      "creator": "South African Tourism from South Africa",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "license_evidence": "assets/license-evidence/p3-b13-richtersveld-landscape-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：South African Tourism from South Africa／CC BY 2.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/p3-b13-richtersveld-landscape-2026-01.jpg",
+      "notes": "Commons: Vue de Northern Cape en Afrique du Sud. | original 4928x3280; P14 direct-image selection 2026-12-08; FOP/personality rights not separately adjudicated."
     },
     {
       "asset_id": "p3-b15-kremlin-red-square",
@@ -96398,6 +96992,88 @@
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/way-of-saint-james-unesco-world-heritage-sites.jpg",
       "notes": "Commons: File:Stjacquescompostelle1.png | original 2955x2080, downloaded 1920x1351 | licence CC BY-SA 3.0; commercial=yes, modification=yes; FOP/personality rights not separately adjudicated."
+    },
+    {
+      "asset_id": "wellington-botanic-garden-2026-01",
+      "home_shard": "archimg",
+      "domain": "archimg.zgjz.org",
+      "base_url": "https://archimg.zgjz.org",
+      "path": "photos/wellington-botanic-garden-2026-01-1280.jpg",
+      "url": "https://archimg.zgjz.org/photos/wellington-botanic-garden-2026-01-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "wellington-botanic-garden-2026-01-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 49203,
+          "sha256": "893cebc7f3252914218f7c3ed36a9bf16b124cff43404d4093671f9ec24dc648",
+          "url": "https://archimg.zgjz.org/photos/wellington-botanic-garden-2026-01-640.avif"
+        },
+        {
+          "name": "wellington-botanic-garden-2026-01-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 77262,
+          "sha256": "8b7ca8d46009ce2598c45065109341359779f209cf45140faf48558a31815865",
+          "url": "https://archimg.zgjz.org/photos/wellington-botanic-garden-2026-01-640.webp"
+        },
+        {
+          "name": "wellington-botanic-garden-2026-01-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 168423,
+          "sha256": "1d6188560b2912af75a701671a107ed8034a95ea2280d44e727d1f888e17decf",
+          "url": "https://archimg.zgjz.org/photos/wellington-botanic-garden-2026-01-1280.avif"
+        },
+        {
+          "name": "wellington-botanic-garden-2026-01-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 272325,
+          "sha256": "33d81816872b41aa4154da9ec14b4089db42c47396412da3462e725665626006",
+          "url": "https://archimg.zgjz.org/photos/wellington-botanic-garden-2026-01-1280.jpg"
+        },
+        {
+          "name": "wellington-botanic-garden-2026-01-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 266820,
+          "sha256": "c4ff6f68a8bc6de410d6d91491c91d99d9526653855f95a79dbd31feecd06dc7",
+          "url": "https://archimg.zgjz.org/photos/wellington-botanic-garden-2026-01-1280.webp"
+        }
+      ],
+      "bytes": 834033,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "building",
+      "medium": "photo",
+      "item_ids": [
+        "wellington-botanic-garden"
+      ],
+      "caption_zh": "惠灵顿植物园的花坛与园中建筑。植物园始建于1868年，依山而建，兼具植物收藏、公共游憩与城市眺望功能。",
+      "caption_en": "Flower beds and a garden building in the Wellington Botanic Garden. Founded in 1868 on a hillside above the city, the garden combines plant collections, public recreation and views over Wellington.",
+      "creator": "Pear285",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license_evidence": "assets/license-evidence/wellington-botanic-garden-2026-01.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "摄影：Pear285／CC BY-SA 4.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/wellington-botanic-garden-2026-01.jpg",
+      "notes": "Commons: Part of Main Garden and Floral Displays garden at Wellington Botanic Garden in New Zealand in 2015. Also showing Wellington Anglican Chinese Mission Church in b | original 1844x1170; P14 direct-image selection 2026-12-08; FOP/personality rights not separately adjudicated."
     },
     {
       "asset_id": "western-xia-mausoleums",
