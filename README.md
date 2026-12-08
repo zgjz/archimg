@@ -2,9 +2,9 @@
 
 建筑、城市、景观、遗址、室内与空间使用。每一张都可以点开，查看它的图注、作者、许可与原始来源。
 
-- 资产：1,240
-- 文件：5,930
-- 体量：816.3 MB
+- 资产：1,198
+- 文件：6,152
+- 体量：871.3 MB
 - 画廊：[https://archimg.zgjz.org/](https://archimg.zgjz.org/)
 - 单图档案：`/photo/<asset_id>.html`
 - 清单：[manifest.json](./manifest.json)
